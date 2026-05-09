@@ -1,0 +1,1167 @@
+Rule,Train Confidence,Test Confidence,Difference,Test Occurrences
+{'coriander leaves'} -> {'mustard seeds'},0.19,0.18,0.0,14
+"{'tomatoes', 'onions'} -> {'coriander leaves'}",0.23,0.23,-0.0,15
+"{'ghee'} -> {'basmati rice', 'onions'}",0.14,0.14,-0.0,16
+"{'coriander leaves'} -> {'garlic', 'tomatoes'}",0.18,0.18,-0.0,14
+{'mustard oil'} -> {'basmati rice'},0.44,0.44,0.0,11
+{'basmati rice'} -> {'mustard oil'},0.15,0.16,-0.0,11
+{'rajma'} -> {'tomatoes'},0.53,0.53,-0.0,9
+"{'ghee'} -> {'tomatoes', 'basmati rice', 'onions'}",0.14,0.13,0.0,15
+{'cardamom'} -> {'sugar'},0.82,0.82,0.0,37
+"{'sugar'} -> {'ghee', 'cardamom'}",0.23,0.23,0.0,21
+{'banana'} -> {'sugar'},1.0,1.0,0.0,12
+"{'milk', 'banana'} -> {'sugar'}",1.0,1.0,0.0,12
+"{'ghee', 'cardamom'} -> {'sugar'}",0.96,0.95,0.0,21
+"{'sugar'} -> {'semolina', 'cardamom'}",0.1,0.1,0.0,9
+"{'tomatoes', 'onions'} -> {'ghee', 'basmati rice'}",0.23,0.23,-0.0,15
+{'coconut'} -> {'sandalwood powder'},0.17,0.17,-0.0,8
+"{'onions'} -> {'tamarind', 'green chillies', 'potatoes'}",0.1,0.1,0.0,10
+"{'curd', 'wheat flour', 'methi leaves'} -> {'ghee'}",1.0,1.0,0.0,4
+"{'tamarind', 'green chillies', 'coriander leaves'} -> {'onions'}",1.0,1.0,0.0,14
+"{'tamarind', 'potatoes', 'coriander leaves'} -> {'onions'}",1.0,1.0,0.0,9
+"{'potatoes', 'coriander leaves'} -> {'tamarind', 'onions'}",0.9,0.9,0.0,9
+"{'potatoes', 'coriander leaves'} -> {'tamarind', 'green chillies', 'onions'}",0.9,0.9,0.0,9
+"{'potatoes', 'coriander leaves'} -> {'tamarind', 'green chillies'}",0.9,0.9,0.0,9
+"{'coriander leaves', 'green chillies', 'potatoes'} -> {'tamarind', 'onions'}",1.0,1.0,0.0,9
+"{'garlic', 'rajma', 'onions'} -> {'tomatoes', 'ginger'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'basmati rice', 'onions'} -> {'tomatoes', 'ginger'}",1.0,1.0,0.0,8
+"{'sugar', 'banana'} -> {'milk'}",1.0,1.0,0.0,12
+"{'namkeen', 'chai masala'} -> {'milk'}",1.0,1.0,0.0,9
+"{'basmati rice'} -> {'ghee', 'tomatoes'}",0.22,0.22,0.0,15
+"{'rajma', 'basmati rice', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'basmati rice', 'onions'} -> {'tomatoes'}",0.96,0.96,-0.0,24
+"{'ghee', 'tomatoes'} -> {'wheat flour'}",0.67,0.67,0.0,18
+"{'basmati rice'} -> {'ghee', 'tomatoes', 'onions'}",0.21,0.22,-0.0,15
+"{'rajma', 'basmati rice', 'onions'} -> {'tomatoes', 'ginger'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'basmati rice'} -> {'tomatoes', 'ginger'}",1.0,1.0,0.0,8
+{'rajma'} -> {'garlic'},0.53,0.53,-0.0,9
+"{'rajma', 'tomatoes', 'basmati rice'} -> {'ginger', 'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'basmati rice'} -> {'ginger', 'onions'}",1.0,1.0,0.0,8
+"{'rajma', 'basmati rice', 'onions'} -> {'garlic', 'tomatoes', 'ginger'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'tomatoes', 'basmati rice'} -> {'ginger', 'onions'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'basmati rice'} -> {'garlic', 'ginger', 'onions'}",1.0,1.0,0.0,8
+"{'potatoes', 'green chillies', 'coriander leaves'} -> {'onions'}",1.0,1.0,0.0,9
+"{'tomatoes', 'garam masala', 'coriander leaves'} -> {'onions'}",1.0,1.0,0.0,15
+"{'rajma', 'tomatoes', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,8
+"{'tomatoes', 'ginger', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,9
+"{'rajma', 'ginger', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'tomatoes', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,9
+"{'garlic', 'rajma', 'basmati rice'} -> {'tomatoes', 'ginger', 'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'ginger', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,9
+"{'tomatoes', 'garam masala'} -> {'onions'}",1.0,1.0,0.0,15
+"{'rajma', 'ginger'} -> {'onions'}",1.0,1.0,0.0,8
+"{'tomatoes', 'coriander leaves'} -> {'onions', 'garam masala'}",0.65,0.65,-0.0,15
+"{'tomatoes', 'ginger', 'garlic', 'rajma', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'tomatoes', 'ginger'} -> {'onions'}",1.0,1.0,0.0,8
+"{'tamarind', 'green chillies', 'coriander leaves', 'potatoes'} -> {'onions'}",1.0,1.0,0.0,9
+"{'rajma', 'tomatoes', 'ginger', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'tomatoes', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'tomatoes', 'ginger', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,9
+"{'garlic', 'rajma', 'ginger', 'basmati rice'} -> {'onions'}",1.0,1.0,0.0,8
+"{'tamarind', 'green chillies', 'potatoes'} -> {'onions'}",1.0,1.0,0.0,10
+"{'rajma', 'tomatoes', 'ginger'} -> {'onions'}",1.0,1.0,0.0,8
+"{'wheat flour', 'ghee', 'tomatoes'} -> {'onions'}",1.0,1.0,0.0,18
+"{'garlic', 'rajma', 'ginger'} -> {'onions'}",1.0,1.0,0.0,8
+"{'potatoes', 'coriander leaves'} -> {'green chillies'}",0.9,0.9,0.0,9
+{'banana'} -> {'milk'},1.0,1.0,0.0,12
+"{'tomatoes'} -> {'garlic', 'coriander leaves'}",0.18,0.18,0.0,14
+"{'onions', 'garam masala', 'coriander leaves'} -> {'tomatoes'}",1.0,1.0,0.0,15
+"{'wheat flour'} -> {'basmati rice', 'toor dal'}",0.29,0.29,0.0,16
+"{'garlic', 'rajma', 'basmati rice'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'basmati rice', 'onions'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'tomatoes', 'coriander leaves'} -> {'garam masala'}",0.65,0.65,-0.0,15
+"{'rajma', 'tomatoes', 'basmati rice'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'potatoes', 'coriander leaves'} -> {'tamarind'}",0.9,0.9,0.0,9
+"{'garlic', 'rajma', 'tomatoes', 'onions'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'basmati rice', 'onions'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'tomatoes', 'basmati rice'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'basmati rice', 'onions'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'onions'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'onions'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger', 'basmati rice'} -> {'garlic', 'onions'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger', 'basmati rice'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'ginger', 'onions'} -> {'garlic'}",0.96,0.96,-0.0,23
+"{'rajma', 'tomatoes', 'basmati rice'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'ginger'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'ginger', 'basmati rice'} -> {'tomatoes', 'onions'}",1.0,1.0,0.0,8
+"{'rajma', 'basmati rice', 'onions'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger', 'basmati rice', 'onions'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'onions'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger', 'onions'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'cardamom'} -> {'semolina', 'sugar'}",0.2,0.2,0.0,9
+"{'rajma', 'tomatoes', 'ginger', 'onions'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'basmati rice', 'onions'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'ginger', 'basmati rice'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'tomatoes', 'ginger', 'onions', 'rajma', 'basmati rice'} -> {'garlic'}",1.0,1.0,0.0,8
+"{'rajma', 'basmati rice', 'onions'} -> {'garlic', 'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'basmati rice', 'onions'} -> {'garlic', 'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'onions'} -> {'garlic', 'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'basmati rice'} -> {'garlic', 'ginger'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'basmati rice'} -> {'tomatoes', 'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'ginger', 'basmati rice'} -> {'tomatoes', 'onions'}",1.0,1.0,0.0,9
+"{'rajma', 'ginger'} -> {'tomatoes', 'onions'}",1.0,1.0,0.0,8
+"{'curd', 'ghee', 'methi leaves'} -> {'wheat flour'}",1.0,1.0,0.0,4
+"{'rajma', 'ginger', 'basmati rice'} -> {'tomatoes', 'onions'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'ginger'} -> {'tomatoes', 'onions'}",1.0,1.0,0.0,8
+"{'tamarind', 'potatoes', 'coriander leaves'} -> {'green chillies'}",1.0,1.0,0.0,9
+"{'green chillies'} -> {'tamarind', 'potatoes', 'onions'}",0.14,0.14,0.0,10
+"{'onions', 'tamarind', 'coriander leaves'} -> {'green chillies'}",1.0,1.0,0.0,14
+"{'green chillies'} -> {'tamarind', 'potatoes'}",0.14,0.14,0.0,10
+"{'rajma', 'ginger', 'basmati rice'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'onions', 'tamarind', 'potatoes', 'coriander leaves'} -> {'green chillies'}",1.0,1.0,0.0,9
+"{'ginger', 'basmati rice', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,9
+"{'garlic', 'rajma', 'basmati rice'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'ginger', 'basmati rice'} -> {'tomatoes'}",1.0,1.0,0.0,9
+"{'garlic', 'basmati rice', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,9
+"{'rajma', 'ginger'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'ginger', 'onions', 'garlic', 'rajma', 'basmati rice'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'ginger', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger', 'basmati rice', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'basmati rice', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'ginger', 'basmati rice'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'ginger', 'basmati rice', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,9
+"{'rajma', 'ginger', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'wheat flour', 'ghee', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,18
+"{'garlic', 'rajma', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'rajma', 'ginger'} -> {'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'ginger', 'onions'} -> {'tomatoes'}",1.0,1.0,0.0,23
+"{'onions', 'coriander leaves', 'green chillies', 'potatoes'} -> {'tamarind'}",1.0,1.0,0.0,9
+{'paneer'} -> {'onions'},0.34,0.34,-0.0,10
+{'onions'} -> {'paneer'},0.1,0.1,0.0,10
+"{'rajma', 'tomatoes', 'ginger', 'basmati rice'} -> {'garlic', 'onions'}",1.0,1.0,0.0,8
+"{'tamarind', 'potatoes', 'coriander leaves'} -> {'green chillies', 'onions'}",1.0,1.0,0.0,9
+"{'ginger', 'onions'} -> {'garlic', 'tomatoes'}",0.96,0.96,-0.0,23
+"{'tomatoes', 'onions', 'garlic', 'rajma', 'basmati rice'} -> {'ginger'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger'} -> {'garlic', 'onions'}",1.0,1.0,0.0,8
+"{'potatoes', 'green chillies', 'coriander leaves'} -> {'tamarind'}",1.0,1.0,0.0,9
+"{'ghee', 'tomatoes'} -> {'wheat flour', 'onions'}",0.67,0.67,0.0,18
+"{'rajma', 'ginger', 'basmati rice', 'onions'} -> {'garlic', 'tomatoes'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger', 'onions'} -> {'garlic', 'tomatoes'}",1.0,1.0,0.0,8
+"{'rajma', 'basmati rice', 'onions'} -> {'garlic', 'tomatoes'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger', 'basmati rice'} -> {'garlic', 'tomatoes'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger'} -> {'garlic', 'tomatoes'}",1.0,1.0,0.0,8
+"{'garlic', 'tomatoes'} -> {'ginger', 'onions'}",0.62,0.62,-0.0,23
+"{'rajma', 'tomatoes', 'ginger'} -> {'garlic', 'onions'}",1.0,1.0,0.0,8
+"{'rajma', 'tomatoes', 'basmati rice'} -> {'garlic', 'onions'}",1.0,1.0,0.0,8
+"{'banana'} -> {'sugar', 'milk'}",1.0,1.0,0.0,12
+"{'potatoes', 'coriander leaves'} -> {'green chillies', 'onions'}",0.9,0.9,0.0,9
+"{'rajma', 'ginger', 'basmati rice'} -> {'garlic', 'tomatoes', 'onions'}",1.0,1.0,0.0,8
+"{'rajma', 'ginger'} -> {'garlic', 'tomatoes', 'onions'}",1.0,1.0,0.0,8
+"{'coconut', 'curry leaves'} -> {'mustard seeds'}",0.93,0.93,0.0,14
+"{'garlic'} -> {'tomatoes', 'onions'}",0.6,0.61,-0.01,30
+{'onions'} -> {'garam masala'},0.14,0.15,-0.01,15
+{'garlic'} -> {'coriander leaves'},0.3,0.29,0.01,14
+"{'garlic', 'tomatoes'} -> {'coriander leaves'}",0.37,0.38,-0.01,14
+"{'onions'} -> {'tamarind', 'potatoes'}",0.1,0.11,-0.01,11
+{'green chillies'} -> {'coriander leaves'},0.63,0.62,0.01,45
+{'coriander leaves'} -> {'green chillies'},0.6,0.59,0.01,45
+"{'tomatoes', 'onions'} -> {'garam masala'}",0.23,0.23,-0.01,15
+"{'onions'} -> {'garlic', 'ginger'}",0.23,0.23,0.01,23
+{'sugar'} -> {'cardamom'},0.39,0.4,-0.01,37
+{'wheat flour'} -> {'mustard oil'},0.17,0.18,-0.01,10
+"{'coriander leaves'} -> {'green chillies', 'potatoes'}",0.13,0.12,0.01,9
+"{'onions'} -> {'tomatoes', 'coriander leaves'}",0.14,0.15,-0.01,15
+"{'tomatoes'} -> {'ghee', 'basmati rice'}",0.19,0.19,-0.01,15
+{'garlic'} -> {'onions'},0.62,0.61,0.01,30
+"{'garlic', 'ginger'} -> {'basmati rice'}",0.4,0.39,0.01,9
+{'tomatoes'} -> {'garam masala'},0.18,0.19,-0.01,15
+"{'ghee'} -> {'basmati rice', 'toor dal'}",0.15,0.15,-0.01,17
+{'onions'} -> {'ginger'},0.24,0.24,0.01,24
+"{'ghee'} -> {'tomatoes', 'basmati rice'}",0.14,0.13,0.01,15
+{'besan'} -> {'ghee'},0.38,0.39,-0.01,15
+{'tomatoes'} -> {'basmati rice'},0.33,0.32,0.01,25
+{'sugar'} -> {'semolina'},0.1,0.1,0.01,9
+"{'tomatoes'} -> {'onions', 'coriander leaves'}",0.18,0.19,-0.01,15
+"{'coriander leaves'} -> {'onions', 'green chillies', 'potatoes'}",0.13,0.12,0.01,9
+"{'onions'} -> {'tomatoes', 'ginger'}",0.24,0.23,0.01,23
+{'coconut'} -> {'camphor'},0.31,0.3,0.01,14
+"{'onions'} -> {'potatoes', 'coriander leaves'}",0.1,0.09,0.01,9
+"{'onions'} -> {'tamarind', 'green chillies', 'coriander leaves', 'potatoes'}",0.1,0.09,0.01,9
+"{'onions'} -> {'garlic', 'tomatoes', 'ginger'}",0.23,0.23,0.01,23
+"{'onions'} -> {'tamarind', 'potatoes', 'coriander leaves'}",0.1,0.09,0.01,9
+"{'onions'} -> {'ghee', 'tomatoes', 'basmati rice'}",0.14,0.15,-0.01,15
+"{'onions'} -> {'potatoes', 'green chillies', 'coriander leaves'}",0.1,0.09,0.01,9
+"{'onions'} -> {'green chillies', 'potatoes'}",0.16,0.18,-0.01,18
+"{'tamarind', 'coriander leaves'} -> {'onions'}",0.99,1.0,-0.01,14
+"{'onions'} -> {'tomatoes', 'basmati rice'}",0.25,0.24,0.01,24
+{'onions'} -> {'basmati rice'},0.26,0.25,0.01,25
+{'mustard seeds'} -> {'coriander leaves'},0.32,0.31,0.01,14
+{'green chillies'} -> {'ginger'},0.16,0.17,-0.01,12
+"{'coriander leaves'} -> {'tomatoes', 'onions'}",0.18,0.2,-0.01,15
+{'chai masala'} -> {'sugar'},0.28,0.29,-0.01,7
+"{'coriander leaves'} -> {'tamarind', 'green chillies', 'potatoes'}",0.13,0.12,0.01,9
+"{'coriander leaves'} -> {'tamarind', 'potatoes', 'onions'}",0.13,0.12,0.01,9
+"{'tamarind'} -> {'green chillies', 'onions'}",0.5,0.52,-0.01,15
+"{'tomatoes'} -> {'ghee', 'basmati rice', 'onions'}",0.18,0.19,-0.01,15
+"{'coriander leaves'} -> {'onions', 'tamarind', 'green chillies', 'potatoes'}",0.13,0.12,0.01,9
+"{'coriander leaves'} -> {'tamarind', 'potatoes'}",0.13,0.12,0.01,9
+"{'onions', 'green chillies', 'coriander leaves'} -> {'potatoes'}",0.42,0.43,-0.01,9
+"{'tomatoes'} -> {'onions', 'garam masala'}",0.18,0.19,-0.01,15
+"{'green chillies'} -> {'potatoes', 'coriander leaves'}",0.14,0.12,0.01,9
+"{'tamarind'} -> {'green chillies', 'coriander leaves'}",0.5,0.48,0.01,14
+"{'basmati rice'} -> {'ghee', 'onions'}",0.22,0.23,-0.01,16
+"{'ginger'} -> {'basmati rice', 'onions'}",0.28,0.27,0.01,9
+"{'onions', 'green chillies', 'coriander leaves'} -> {'tamarind', 'potatoes'}",0.42,0.43,-0.01,9
+"{'ginger'} -> {'tomatoes', 'basmati rice', 'onions'}",0.28,0.27,0.01,9
+"{'ginger'} -> {'tomatoes', 'basmati rice'}",0.28,0.27,0.01,9
+"{'sugar', 'cardamom'} -> {'semolina'}",0.25,0.24,0.01,9
+{'cardamom'} -> {'semolina'},0.21,0.2,0.01,9
+"{'onions'} -> {'tomatoes', 'garam masala'}",0.14,0.15,-0.01,15
+"{'tomatoes'} -> {'garlic', 'ginger', 'onions'}",0.31,0.3,0.01,23
+"{'garlic', 'tomatoes'} -> {'ginger'}",0.63,0.62,0.01,23
+"{'tomatoes', 'onions'} -> {'garam masala', 'coriander leaves'}",0.22,0.23,-0.01,15
+"{'garlic', 'ginger'} -> {'tomatoes', 'basmati rice', 'onions'}",0.4,0.39,0.01,9
+{'incense sticks'} -> {'camphor'},0.55,0.54,0.01,14
+"{'green chillies'} -> {'onions', 'potatoes', 'coriander leaves'}",0.14,0.12,0.01,9
+"{'tamarind'} -> {'onions', 'coriander leaves'}",0.5,0.48,0.01,14
+"{'green chillies'} -> {'tamarind', 'potatoes', 'coriander leaves'}",0.14,0.12,0.01,9
+"{'green chillies'} -> {'onions', 'tamarind', 'potatoes', 'coriander leaves'}",0.14,0.12,0.01,9
+"{'tamarind', 'coriander leaves'} -> {'green chillies'}",0.99,1.0,-0.01,14
+"{'ghee', 'basmati rice'} -> {'toor dal'}",0.51,0.5,0.01,17
+"{'toor dal'} -> {'ghee', 'basmati rice'}",0.42,0.4,0.01,17
+{'curry leaves'} -> {'mustard seeds'},0.66,0.68,-0.01,21
+"{'garlic', 'ginger'} -> {'basmati rice', 'onions'}",0.4,0.39,0.01,9
+"{'tamarind'} -> {'onions', 'green chillies', 'coriander leaves'}",0.5,0.48,0.01,14
+"{'garlic'} -> {'tomatoes', 'ginger'}",0.46,0.47,-0.01,23
+"{'garlic', 'ginger'} -> {'tomatoes', 'basmati rice'}",0.4,0.39,0.01,9
+"{'green chillies', 'onions'} -> {'potatoes', 'coriander leaves'}",0.26,0.25,0.01,9
+"{'ginger'} -> {'garlic', 'basmati rice'}",0.27,0.27,-0.01,9
+"{'ginger'} -> {'garlic', 'tomatoes', 'basmati rice', 'onions'}",0.27,0.27,-0.01,9
+"{'ginger'} -> {'garlic', 'basmati rice', 'onions'}",0.27,0.27,-0.01,9
+"{'ginger'} -> {'garlic', 'tomatoes', 'basmati rice'}",0.27,0.27,-0.01,9
+"{'tamarind', 'coriander leaves'} -> {'green chillies', 'onions'}",0.99,1.0,-0.01,14
+"{'green chillies', 'onions'} -> {'tamarind', 'potatoes', 'coriander leaves'}",0.26,0.25,0.01,9
+{'phenyl'} -> {'toilet cleaner'},0.49,0.5,-0.01,10
+"{'curry leaves'} -> {'coconut oil', 'mustard seeds'}",0.43,0.42,0.01,13
+{'sugar'} -> {'mangoes'},0.1,0.11,-0.01,10
+{'sugar'} -> {'ghee'},0.31,0.33,-0.01,30
+{'mangoes'} -> {'sugar'},0.35,0.34,0.01,10
+{'sugar'} -> {'chai masala'},0.1,0.08,0.02,7
+"{'rajma', 'basmati rice'} -> {'garlic', 'onions'}",0.9,0.89,0.02,8
+"{'rajma', 'basmati rice'} -> {'garlic', 'tomatoes', 'onions'}",0.9,0.89,0.02,8
+{'milk'} -> {'paneer'},0.12,0.14,-0.02,10
+{'paneer'} -> {'milk'},0.36,0.34,0.02,10
+"{'garlic', 'basmati rice'} -> {'rajma', 'ginger', 'onions'}",0.9,0.89,0.02,8
+"{'onions'} -> {'garlic', 'basmati rice'}",0.11,0.09,0.02,9
+{'tomatoes'} -> {'garlic'},0.5,0.48,0.02,37
+{'rajma'} -> {'basmati rice'},0.55,0.53,0.02,9
+{'wheat flour'} -> {'toor dal'},0.3,0.32,-0.02,18
+"{'rajma', 'basmati rice'} -> {'onions'}",0.9,0.89,0.02,8
+"{'tamarind', 'green chillies'} -> {'onions', 'potatoes', 'coriander leaves'}",0.54,0.56,-0.02,9
+"{'garlic', 'basmati rice'} -> {'rajma', 'onions'}",0.9,0.89,0.02,8
+{'sugar'} -> {'banana'},0.11,0.13,-0.02,12
+"{'onions'} -> {'garam masala', 'coriander leaves'}",0.13,0.15,-0.02,15
+"{'milk', 'coffee powder'} -> {'sugar'}",0.98,1.0,-0.02,19
+"{'garlic', 'rajma', 'tomatoes'} -> {'onions'}",0.98,1.0,-0.02,8
+"{'green chillies', 'coriander leaves'} -> {'potatoes', 'onions'}",0.22,0.2,0.02,9
+"{'garlic', 'tomatoes', 'ginger'} -> {'onions'}",0.98,1.0,-0.02,23
+"{'sugar'} -> {'milk', 'banana'}",0.11,0.13,-0.02,12
+"{'onions'} -> {'rajma', 'basmati rice'}",0.1,0.08,0.02,8
+"{'garlic', 'basmati rice'} -> {'rajma', 'ginger'}",0.9,0.89,0.02,8
+"{'onions'} -> {'garlic', 'ginger', 'basmati rice'}",0.11,0.09,0.02,9
+"{'onions'} -> {'garlic', 'tomatoes', 'basmati rice'}",0.11,0.09,0.02,9
+"{'tamarind', 'green chillies'} -> {'potatoes', 'coriander leaves'}",0.54,0.56,-0.02,9
+"{'ghee', 'tomatoes', 'basmati rice'} -> {'onions'}",0.98,1.0,-0.02,15
+"{'green chillies', 'potatoes'} -> {'onions'}",0.98,1.0,-0.02,18
+"{'onions'} -> {'tomatoes', 'ginger', 'garlic', 'rajma', 'basmati rice'}",0.1,0.08,0.02,8
+"{'onions'} -> {'rajma', 'tomatoes', 'ginger', 'basmati rice'}",0.1,0.08,0.02,8
+"{'onions'} -> {'garlic', 'rajma', 'tomatoes', 'basmati rice'}",0.1,0.08,0.02,8
+"{'onions'} -> {'garlic', 'rajma', 'ginger', 'basmati rice'}",0.1,0.08,0.02,8
+"{'onions'} -> {'rajma', 'tomatoes', 'basmati rice'}",0.1,0.08,0.02,8
+"{'onions'} -> {'rajma', 'ginger', 'basmati rice'}",0.1,0.08,0.02,8
+"{'onions'} -> {'garlic', 'rajma', 'basmati rice'}",0.1,0.08,0.02,8
+"{'onions'} -> {'garlic', 'tomatoes', 'ginger', 'basmati rice'}",0.11,0.09,0.02,9
+"{'green chillies', 'onions'} -> {'tamarind', 'potatoes'}",0.26,0.28,-0.02,10
+"{'coconut', 'incense sticks'} -> {'camphor'}",0.83,0.85,-0.02,11
+"{'onions', 'coriander leaves'} -> {'tamarind', 'potatoes'}",0.27,0.25,0.02,9
+"{'garlic'} -> {'tomatoes', 'basmati rice'}",0.21,0.18,0.02,9
+"{'onions'} -> {'garlic', 'tomatoes'}",0.31,0.29,0.02,30
+"{'onions'} -> {'tomatoes', 'garam masala', 'coriander leaves'}",0.13,0.15,-0.02,15
+"{'garlic', 'basmati rice'} -> {'rajma'}",0.9,0.89,0.02,8
+"{'onions'} -> {'tomatoes', 'ginger', 'basmati rice'}",0.11,0.09,0.02,9
+"{'onions'} -> {'ginger', 'basmati rice'}",0.11,0.09,0.02,9
+"{'garlic', 'basmati rice'} -> {'rajma', 'tomatoes'}",0.9,0.89,0.02,8
+{'garlic'} -> {'rajma'},0.21,0.18,0.02,9
+"{'green chillies'} -> {'potatoes', 'onions'}",0.23,0.25,-0.02,18
+"{'garlic', 'tomatoes'} -> {'onions'}",0.83,0.81,0.02,30
+"{'garlic'} -> {'tomatoes', 'basmati rice', 'onions'}",0.21,0.18,0.02,9
+"{'garlic'} -> {'basmati rice', 'onions'}",0.21,0.18,0.02,9
+{'basmati rice'} -> {'toor dal'},0.37,0.39,-0.02,27
+"{'ginger'} -> {'garlic', 'rajma', 'tomatoes', 'onions'}",0.27,0.24,0.02,8
+"{'ginger'} -> {'rajma', 'tomatoes', 'onions'}",0.27,0.24,0.02,8
+"{'ginger'} -> {'garlic', 'rajma', 'onions'}",0.27,0.24,0.02,8
+"{'sugar', 'coffee powder'} -> {'milk'}",0.98,1.0,-0.02,19
+{'chai masala'} -> {'milk'},0.69,0.67,0.02,16
+{'green chillies'} -> {'potatoes'},0.23,0.25,-0.02,18
+"{'garlic', 'basmati rice', 'onions'} -> {'tomatoes', 'ginger'}",0.98,1.0,-0.02,9
+"{'garlic', 'rajma', 'tomatoes'} -> {'ginger', 'onions'}",0.98,1.0,-0.02,8
+"{'garlic', 'tomatoes', 'basmati rice'} -> {'ginger', 'onions'}",0.98,1.0,-0.02,9
+"{'tomatoes'} -> {'garlic', 'ginger'}",0.32,0.3,0.02,23
+"{'rajma', 'basmati rice'} -> {'tomatoes'}",0.9,0.89,0.02,8
+{'ginger'} -> {'rajma'},0.27,0.24,0.02,8
+"{'tomatoes'} -> {'basmati rice', 'onions'}",0.33,0.31,0.02,24
+"{'garlic'} -> {'tomatoes', 'coriander leaves'}",0.26,0.29,-0.02,14
+"{'tomatoes'} -> {'coriander leaves', 'garam masala'}",0.17,0.19,-0.02,15
+{'coffee powder'} -> {'milk'},0.59,0.61,-0.02,19
+"{'ginger'} -> {'tomatoes', 'onions', 'garlic', 'rajma', 'basmati rice'}",0.26,0.24,0.02,8
+"{'ginger'} -> {'rajma', 'tomatoes', 'basmati rice', 'onions'}",0.26,0.24,0.02,8
+"{'ginger'} -> {'garlic', 'rajma', 'tomatoes', 'basmati rice'}",0.26,0.24,0.02,8
+"{'ginger'} -> {'garlic', 'rajma', 'basmati rice', 'onions'}",0.26,0.24,0.02,8
+"{'ginger'} -> {'rajma', 'tomatoes', 'basmati rice'}",0.26,0.24,0.02,8
+"{'ginger'} -> {'rajma', 'basmati rice', 'onions'}",0.26,0.24,0.02,8
+"{'ginger'} -> {'garlic', 'rajma', 'basmati rice'}",0.26,0.24,0.02,8
+{'ghee'} -> {'basmati rice'},0.28,0.3,-0.02,34
+{'green chillies'} -> {'garlic'},0.23,0.25,-0.02,18
+{'ghee'} -> {'toor dal'},0.16,0.18,-0.02,20
+"{'tomatoes'} -> {'ginger', 'onions'}",0.32,0.3,0.02,23
+"{'ginger', 'onions'} -> {'tomatoes'}",0.98,0.96,0.02,23
+"{'tomatoes', 'onions'} -> {'wheat flour'}",0.37,0.39,-0.02,25
+"{'rajma', 'basmati rice'} -> {'garlic', 'tomatoes', 'ginger', 'onions'}",0.9,0.89,0.02,8
+"{'rajma', 'basmati rice'} -> {'garlic', 'ginger', 'onions'}",0.9,0.89,0.02,8
+"{'tomatoes'} -> {'onions', 'garam masala', 'coriander leaves'}",0.17,0.19,-0.02,15
+{'onions'} -> {'turmeric'},0.13,0.15,-0.02,15
+{'coriander leaves'} -> {'potatoes'},0.15,0.13,0.02,10
+{'onions'} -> {'wheat flour'},0.23,0.25,-0.02,25
+{'coriander leaves'} -> {'garlic'},0.2,0.18,0.02,14
+"{'coconut oil'} -> {'mustard seeds', 'curry leaves'}",0.59,0.57,0.02,13
+"{'ginger'} -> {'garlic', 'rajma', 'tomatoes'}",0.27,0.24,0.02,8
+"{'ginger'} -> {'rajma', 'tomatoes'}",0.27,0.24,0.02,8
+"{'ginger'} -> {'garlic', 'rajma'}",0.27,0.24,0.02,8
+"{'garlic', 'tomatoes', 'basmati rice', 'onions'} -> {'ginger'}",0.98,1.0,-0.02,9
+"{'garlic', 'rajma', 'tomatoes'} -> {'ginger'}",0.98,1.0,-0.02,8
+"{'garlic', 'tomatoes', 'basmati rice'} -> {'ginger'}",0.98,1.0,-0.02,9
+"{'garlic', 'basmati rice', 'onions'} -> {'ginger'}",0.98,1.0,-0.02,9
+"{'tomatoes'} -> {'garlic', 'ginger', 'basmati rice', 'onions'}",0.14,0.12,0.02,9
+"{'tomatoes'} -> {'garlic', 'ginger', 'basmati rice'}",0.14,0.12,0.02,9
+"{'green chillies', 'coriander leaves'} -> {'potatoes'}",0.22,0.2,0.02,9
+{'milk'} -> {'bread'},0.19,0.21,-0.02,15
+{'coriander leaves'} -> {'garam masala'},0.18,0.2,-0.02,15
+"{'ginger'} -> {'rajma', 'onions'}",0.27,0.24,0.02,8
+"{'rajma', 'basmati rice'} -> {'garlic', 'tomatoes'}",0.9,0.89,0.02,8
+{'basmati rice'} -> {'wheat flour'},0.28,0.26,0.02,18
+{'wheat flour'} -> {'basmati rice'},0.3,0.32,-0.02,18
+{'onions'} -> {'coriander leaves'},0.37,0.35,0.02,36
+{'coriander leaves'} -> {'onions'},0.49,0.47,0.02,36
+{'kumkum'} -> {'incense sticks'},0.44,0.46,-0.02,6
+"{'onions', 'besan'} -> {'green chillies'}",0.98,1.0,-0.02,9
+"{'rajma', 'basmati rice'} -> {'tomatoes', 'ginger', 'onions'}",0.9,0.89,0.02,8
+"{'rajma', 'basmati rice'} -> {'garlic', 'tomatoes', 'ginger'}",0.9,0.89,0.02,8
+"{'basmati rice'} -> {'ghee', 'toor dal'}",0.23,0.25,-0.02,17
+{'tamarind'} -> {'coriander leaves'},0.5,0.48,0.02,14
+"{'sugar', 'cardamom'} -> {'ghee'}",0.59,0.57,0.02,21
+{'mustard seeds'} -> {'coconut'},0.36,0.33,0.02,15
+"{'coriander leaves'} -> {'potatoes', 'onions'}",0.14,0.12,0.02,9
+"{'cardamom'} -> {'sugar', 'ghee'}",0.49,0.47,0.02,21
+"{'rajma', 'basmati rice'} -> {'tomatoes', 'onions'}",0.9,0.89,0.02,8
+"{'onions'} -> {'ghee', 'basmati rice'}",0.14,0.16,-0.02,16
+{'ginger'} -> {'basmati rice'},0.28,0.3,-0.02,10
+"{'rajma', 'basmati rice'} -> {'garlic', 'ginger'}",0.9,0.89,0.02,8
+"{'green chillies', 'coriander leaves'} -> {'tamarind', 'potatoes', 'onions'}",0.22,0.2,0.02,9
+"{'ginger'} -> {'rajma', 'basmati rice'}",0.26,0.24,0.02,8
+"{'rajma', 'basmati rice'} -> {'ginger'}",0.9,0.89,0.02,8
+"{'sugar', 'milk'} -> {'banana'}",0.25,0.28,-0.02,12
+"{'onions', 'coriander leaves'} -> {'green chillies', 'potatoes'}",0.27,0.25,0.02,9
+"{'garlic', 'basmati rice'} -> {'rajma', 'tomatoes', 'ginger', 'onions'}",0.9,0.89,0.02,8
+"{'garlic', 'basmati rice'} -> {'rajma', 'tomatoes', 'onions'}",0.9,0.89,0.02,8
+"{'garlic', 'basmati rice'} -> {'rajma', 'tomatoes', 'ginger'}",0.9,0.89,0.02,8
+"{'rajma', 'basmati rice'} -> {'ginger', 'onions'}",0.9,0.89,0.02,8
+"{'green chillies', 'coriander leaves'} -> {'tamarind', 'potatoes'}",0.22,0.2,0.02,9
+"{'ghee', 'basmati rice'} -> {'onions'}",0.5,0.47,0.02,16
+{'ghee'} -> {'semolina'},0.1,0.08,0.02,9
+{'cardamom'} -> {'ghee'},0.51,0.49,0.02,22
+{'basmati rice'} -> {'tomatoes'},0.38,0.36,0.02,25
+"{'basmati rice', 'toor dal'} -> {'ghee'}",0.61,0.63,-0.02,17
+"{'garlic'} -> {'tomatoes', 'ginger', 'basmati rice', 'onions'}",0.2,0.18,0.02,9
+"{'garlic'} -> {'ginger', 'onions'}",0.45,0.47,-0.02,23
+"{'rajma', 'basmati rice'} -> {'garlic'}",0.9,0.89,0.02,8
+"{'garlic'} -> {'tomatoes', 'ginger', 'onions'}",0.45,0.47,-0.02,23
+"{'tomatoes', 'ginger', 'onions'} -> {'garlic'}",0.98,1.0,-0.02,23
+"{'garlic'} -> {'tomatoes', 'ginger', 'basmati rice'}",0.2,0.18,0.02,9
+"{'garlic'} -> {'ginger', 'basmati rice', 'onions'}",0.2,0.18,0.02,9
+"{'garlic'} -> {'ginger', 'basmati rice'}",0.2,0.18,0.02,9
+"{'rajma', 'basmati rice'} -> {'tomatoes', 'ginger'}",0.9,0.89,0.02,8
+{'ghee'} -> {'wheat flour'},0.31,0.29,0.02,32
+{'coffee powder'} -> {'sugar'},0.59,0.61,-0.02,19
+{'ghee'} -> {'besan'},0.15,0.13,0.02,15
+"{'onions', 'coriander leaves'} -> {'tamarind', 'green chillies', 'potatoes'}",0.27,0.25,0.02,9
+"{'rajma', 'ginger', 'onions'} -> {'tomatoes', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'onions'} -> {'tomatoes', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'ginger'} -> {'tomatoes', 'basmati rice'}",0.97,1.0,-0.03,8
+{'tomatoes'} -> {'green chillies'},0.19,0.22,-0.03,17
+"{'mustard seeds', 'curry leaves'} -> {'coconut oil'}",0.65,0.62,0.03,13
+"{'rajma', 'tomatoes', 'onions'} -> {'garlic', 'ginger', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'ginger'} -> {'garlic', 'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'onions'} -> {'tomatoes', 'ginger', 'basmati rice'}",0.97,1.0,-0.03,8
+{'garlic'} -> {'basmati rice'},0.22,0.18,0.03,9
+{'tomatoes'} -> {'coriander leaves'},0.27,0.3,-0.03,23
+{'coriander leaves'} -> {'coconut'},0.21,0.24,-0.03,18
+"{'garlic', 'rajma', 'tomatoes', 'onions'} -> {'ginger', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'curry leaves'} -> {'coconut', 'mustard seeds'}",0.43,0.45,-0.03,14
+"{'coconut oil', 'mustard seeds'} -> {'curry leaves'}",0.97,1.0,-0.03,13
+"{'rajma', 'ginger'} -> {'garlic', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'garlic', 'onions'} -> {'tomatoes', 'ginger', 'basmati rice'}",0.33,0.3,0.03,9
+"{'garlic', 'onions'} -> {'ginger', 'basmati rice'}",0.33,0.3,0.03,9
+"{'onions'} -> {'green chillies', 'coriander leaves'}",0.24,0.21,0.03,21
+{'onions'} -> {'green chillies'},0.38,0.35,0.03,36
+"{'garlic', 'onions'} -> {'tomatoes', 'basmati rice'}",0.33,0.3,0.03,9
+"{'tamarind', 'onions'} -> {'green chillies'}",0.97,0.94,0.03,15
+"{'onions', 'potatoes', 'coriander leaves'} -> {'green chillies'}",0.97,1.0,-0.03,9
+"{'garlic', 'rajma', 'tomatoes', 'ginger'} -> {'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'rajma', 'tomatoes', 'ginger'} -> {'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'onions'} -> {'garlic', 'rajma'}",0.11,0.08,0.03,8
+"{'garlic'} -> {'tomatoes', 'ginger', 'onions', 'rajma', 'basmati rice'}",0.2,0.16,0.03,8
+"{'garlic'} -> {'rajma', 'tomatoes', 'basmati rice', 'onions'}",0.2,0.16,0.03,8
+"{'garlic'} -> {'rajma', 'tomatoes', 'ginger', 'basmati rice'}",0.2,0.16,0.03,8
+"{'garlic'} -> {'rajma', 'ginger', 'basmati rice', 'onions'}",0.2,0.16,0.03,8
+"{'tomatoes', 'ginger'} -> {'onions'}",0.97,1.0,-0.03,23
+"{'wheat flour', 'methi leaves'} -> {'ghee'}",0.97,1.0,-0.03,4
+"{'tamarind', 'potatoes'} -> {'onions'}",0.97,1.0,-0.03,11
+"{'tomatoes', 'basmati rice'} -> {'onions'}",0.99,0.96,0.03,24
+"{'onions'} -> {'garlic', 'rajma', 'tomatoes'}",0.11,0.08,0.03,8
+"{'onions'} -> {'rajma', 'tomatoes'}",0.11,0.08,0.03,8
+"{'rajma'} -> {'garlic', 'ginger', 'basmati rice', 'onions'}",0.5,0.47,0.03,8
+"{'garlic'} -> {'rajma', 'tomatoes', 'basmati rice'}",0.2,0.16,0.03,8
+"{'garlic'} -> {'rajma', 'basmati rice', 'onions'}",0.2,0.16,0.03,8
+"{'garlic'} -> {'rajma', 'ginger', 'basmati rice'}",0.2,0.16,0.03,8
+{'toor dal'} -> {'ghee'},0.45,0.48,-0.03,20
+"{'tomatoes'} -> {'ginger', 'onions', 'garlic', 'rajma', 'basmati rice'}",0.14,0.1,0.03,8
+"{'tomatoes'} -> {'rajma', 'ginger', 'basmati rice', 'onions'}",0.14,0.1,0.03,8
+"{'tomatoes'} -> {'garlic', 'rajma', 'basmati rice', 'onions'}",0.14,0.1,0.03,8
+"{'tomatoes'} -> {'garlic', 'rajma', 'ginger', 'basmati rice'}",0.14,0.1,0.03,8
+"{'tomatoes'} -> {'rajma', 'basmati rice', 'onions'}",0.14,0.1,0.03,8
+"{'tomatoes'} -> {'rajma', 'ginger', 'basmati rice'}",0.14,0.1,0.03,8
+"{'tomatoes'} -> {'ginger', 'basmati rice', 'onions'}",0.15,0.12,0.03,9
+"{'tomatoes'} -> {'ginger', 'basmati rice'}",0.15,0.12,0.03,9
+"{'basmati rice'} -> {'garlic', 'ginger'}",0.16,0.13,0.03,9
+{'onions'} -> {'garlic'},0.32,0.29,0.03,30
+"{'garlic', 'rajma', 'ginger', 'onions'} -> {'tomatoes', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'coffee powder'} -> {'sugar', 'milk'}",0.58,0.61,-0.03,19
+"{'rajma', 'tomatoes', 'ginger', 'onions'} -> {'garlic', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'tomatoes', 'onions'} -> {'garlic', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'tomatoes', 'ginger'} -> {'garlic', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'ginger', 'onions'} -> {'garlic', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'tomatoes', 'ginger'} -> {'garlic'}",0.97,1.0,-0.03,23
+"{'garlic', 'tomatoes', 'onions'} -> {'ginger'}",0.74,0.77,-0.03,23
+"{'garlic'} -> {'rajma', 'basmati rice'}",0.2,0.16,0.03,8
+"{'onions'} -> {'rajma', 'tomatoes', 'ginger'}",0.11,0.08,0.03,8
+"{'onions'} -> {'garlic', 'rajma', 'ginger'}",0.11,0.08,0.03,8
+"{'onions'} -> {'rajma', 'ginger'}",0.11,0.08,0.03,8
+"{'rajma'} -> {'garlic', 'ginger', 'basmati rice'}",0.5,0.47,0.03,8
+"{'tamarind', 'onions'} -> {'potatoes', 'coriander leaves'}",0.53,0.56,-0.03,9
+"{'tamarind', 'onions'} -> {'coriander leaves', 'green chillies', 'potatoes'}",0.53,0.56,-0.03,9
+"{'onions', 'potatoes', 'coriander leaves'} -> {'tamarind', 'green chillies'}",0.97,1.0,-0.03,9
+"{'rajma'} -> {'tomatoes', 'ginger', 'onions', 'garlic', 'basmati rice'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'garlic', 'tomatoes', 'ginger', 'basmati rice'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'garlic', 'tomatoes', 'basmati rice', 'onions'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'garlic', 'tomatoes', 'basmati rice'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'garlic', 'basmati rice', 'onions'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'tomatoes', 'ginger', 'basmati rice', 'onions'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'tomatoes', 'ginger', 'basmati rice'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'ginger', 'basmati rice', 'onions'}",0.5,0.47,0.03,8
+{'curry leaves'} -> {'coconut oil'},0.45,0.42,0.03,13
+"{'onions'} -> {'garlic', 'rajma', 'tomatoes', 'ginger'}",0.11,0.08,0.03,8
+"{'onions', 'coriander leaves'} -> {'potatoes'}",0.28,0.25,0.03,9
+"{'rajma', 'tomatoes', 'ginger'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'ginger', 'onions'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'coconut'} -> {'incense sticks', 'camphor'}",0.27,0.23,0.03,11
+"{'basmati rice'} -> {'wheat flour', 'toor dal'}",0.26,0.23,0.03,16
+"{'basmati rice'} -> {'tomatoes', 'onions'}",0.38,0.35,0.03,24
+"{'garlic', 'rajma', 'ginger'} -> {'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'rajma', 'ginger'} -> {'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'tomatoes', 'ginger', 'onions', 'garlic', 'rajma'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'tomatoes', 'ginger', 'onions'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'tomatoes', 'onions'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'tomatoes', 'ginger'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'ginger', 'onions'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'tomatoes', 'onions'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+{'papad'} -> {'curd'},0.4,0.44,-0.03,7
+"{'tomatoes'} -> {'garlic', 'onions'}",0.42,0.39,0.03,30
+"{'garlic', 'onions'} -> {'tomatoes'}",0.97,1.0,-0.03,30
+{'ginger'} -> {'garlic'},0.67,0.7,-0.03,23
+"{'wheat flour', 'ghee', 'methi leaves'} -> {'curd'}",0.97,1.0,-0.03,4
+"{'ghee'} -> {'wheat flour', 'tomatoes', 'onions'}",0.13,0.16,-0.03,18
+"{'ghee'} -> {'wheat flour', 'tomatoes'}",0.13,0.16,-0.03,18
+"{'tomatoes', 'basmati rice'} -> {'ghee'}",0.57,0.6,-0.03,15
+{'tomatoes'} -> {'ginger'},0.33,0.3,0.03,23
+"{'rajma'} -> {'ginger', 'basmati rice'}",0.5,0.47,0.03,8
+"{'onions'} -> {'wheat flour', 'tomatoes'}",0.22,0.25,-0.03,25
+"{'rajma', 'ginger'} -> {'tomatoes', 'basmati rice'}",0.97,1.0,-0.03,8
+{'tomatoes'} -> {'rajma'},0.14,0.12,0.03,9
+"{'basmati rice'} -> {'garlic', 'tomatoes', 'ginger', 'onions'}",0.16,0.13,0.03,9
+"{'basmati rice'} -> {'garlic', 'ginger', 'onions'}",0.16,0.13,0.03,9
+{'green chillies'} -> {'tamarind'},0.26,0.22,0.03,16
+"{'rajma', 'ginger'} -> {'tomatoes', 'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+{'curd'} -> {'papad'},0.16,0.13,0.03,7
+"{'garlic', 'onions'} -> {'basmati rice'}",0.33,0.3,0.03,9
+{'onions'} -> {'tamarind'},0.19,0.16,0.03,16
+"{'coconut oil', 'curry leaves'} -> {'mustard seeds'}",0.97,1.0,-0.03,13
+"{'rajma'} -> {'garlic', 'basmati rice'}",0.5,0.47,0.03,8
+{'mustard oil'} -> {'wheat flour'},0.43,0.4,0.03,10
+"{'garlic', 'rajma', 'ginger'} -> {'tomatoes', 'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'ghee'} -> {'wheat flour', 'onions'}",0.13,0.16,-0.03,18
+"{'ghee', 'methi leaves'} -> {'wheat flour'}",0.97,1.0,-0.03,4
+{'basmati rice'} -> {'ginger'},0.17,0.14,0.03,10
+"{'potatoes'} -> {'tamarind', 'onions'}",0.31,0.28,0.03,11
+"{'garlic', 'rajma', 'onions'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'ginger'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'ginger'} -> {'basmati rice'}",0.97,1.0,-0.03,8
+"{'coriander leaves'} -> {'onions', 'tomatoes', 'garam masala'}",0.17,0.2,-0.03,15
+"{'coriander leaves'} -> {'tomatoes', 'garam masala'}",0.17,0.2,-0.03,15
+{'curry leaves'} -> {'coconut'},0.46,0.48,-0.03,15
+"{'mustard seeds', 'curry leaves'} -> {'coconut'}",0.64,0.67,-0.03,14
+"{'ghee', 'tomatoes', 'onions'} -> {'wheat flour'}",0.69,0.67,0.03,18
+"{'tomatoes'} -> {'rajma', 'basmati rice'}",0.14,0.1,0.03,8
+"{'coriander leaves'} -> {'onions', 'garam masala'}",0.17,0.2,-0.03,15
+"{'tomatoes'} -> {'garlic', 'basmati rice'}",0.14,0.12,0.03,9
+"{'tomatoes'} -> {'wheat flour', 'onions'}",0.29,0.32,-0.03,25
+"{'basmati rice'} -> {'garlic', 'tomatoes', 'ginger'}",0.16,0.13,0.03,9
+{'curd'} -> {'ghee'},0.48,0.45,0.03,24
+"{'tomatoes'} -> {'garlic', 'rajma', 'basmati rice'}",0.14,0.1,0.03,8
+"{'tomatoes'} -> {'garlic', 'basmati rice', 'onions'}",0.14,0.12,0.03,9
+"{'rajma', 'tomatoes', 'onions'} -> {'ginger', 'basmati rice'}",0.97,1.0,-0.03,8
+{'garlic'} -> {'tomatoes'},0.72,0.76,-0.03,37
+{'tamarind'} -> {'onions'},0.52,0.55,-0.03,16
+{'curd'} -> {'cardamom'},0.16,0.13,0.03,7
+"{'rajma'} -> {'basmati rice', 'onions'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'tomatoes', 'basmati rice'}",0.5,0.47,0.03,8
+"{'rajma'} -> {'tomatoes', 'basmati rice', 'onions'}",0.5,0.47,0.03,8
+"{'potatoes', 'coriander leaves'} -> {'onions'}",0.93,0.9,0.03,9
+"{'semolina', 'cardamom'} -> {'sugar'}",0.97,1.0,-0.03,9
+"{'onions', 'potatoes', 'coriander leaves'} -> {'tamarind'}",0.97,1.0,-0.03,9
+"{'rajma', 'ginger'} -> {'garlic', 'tomatoes', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'tomatoes', 'ginger'} -> {'garlic', 'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'rajma', 'ginger', 'onions'} -> {'garlic', 'tomatoes', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'rajma', 'ginger'} -> {'garlic', 'tomatoes', 'basmati rice', 'onions'}",0.97,1.0,-0.03,8
+"{'garlic', 'rajma', 'onions'} -> {'ginger', 'basmati rice'}",0.97,1.0,-0.03,8
+"{'tamarind'} -> {'potatoes', 'green chillies', 'coriander leaves'}",0.27,0.31,-0.04,9
+{'basmati rice'} -> {'onions'},0.4,0.36,0.04,25
+{'potatoes'} -> {'tamarind'},0.31,0.28,0.04,11
+{'coconut'} -> {'incense sticks'},0.32,0.28,0.04,13
+"{'rajma'} -> {'tomatoes', 'ginger'}",0.51,0.47,0.04,8
+{'cardamom'} -> {'curd'},0.2,0.16,0.04,7
+"{'tomatoes', 'ginger', 'basmati rice'} -> {'garlic', 'rajma', 'onions'}",0.93,0.89,0.04,8
+"{'ghee', 'tomatoes'} -> {'onions'}",0.96,1.0,-0.04,27
+"{'tomatoes', 'ginger', 'basmati rice'} -> {'rajma', 'onions'}",0.93,0.89,0.04,8
+"{'green chillies', 'potatoes'} -> {'tamarind', 'onions'}",0.6,0.56,0.04,10
+"{'tomatoes', 'coriander leaves'} -> {'onions'}",0.69,0.65,0.04,15
+"{'tomatoes'} -> {'rajma', 'ginger'}",0.14,0.1,0.04,8
+"{'tamarind'} -> {'onions', 'coriander leaves', 'green chillies', 'potatoes'}",0.27,0.31,-0.04,9
+"{'tomatoes'} -> {'rajma', 'onions'}",0.14,0.1,0.04,8
+{'rajma'} -> {'ginger'},0.51,0.47,0.04,8
+"{'tomatoes', 'ginger'} -> {'garlic', 'basmati rice', 'onions'}",0.43,0.39,0.04,9
+"{'coconut'} -> {'mustard seeds', 'curry leaves'}",0.26,0.3,-0.04,14
+"{'tomatoes'} -> {'garlic', 'green chillies'}",0.18,0.22,-0.04,17
+{'toor dal'} -> {'basmati rice'},0.68,0.64,0.04,27
+{'onions'} -> {'tomatoes'},0.59,0.63,-0.04,64
+{'coconut'} -> {'curry leaves'},0.28,0.32,-0.04,15
+"{'tomatoes', 'ginger'} -> {'garlic', 'basmati rice'}",0.43,0.39,0.04,9
+"{'onions', 'tomatoes', 'garam masala'} -> {'coriander leaves'}",0.96,1.0,-0.04,15
+"{'tomatoes', 'onions'} -> {'garlic', 'basmati rice'}",0.18,0.14,0.04,9
+{'milk'} -> {'banana'},0.13,0.17,-0.04,12
+"{'milk'} -> {'sugar', 'banana'}",0.13,0.17,-0.04,12
+"{'rajma'} -> {'garlic', 'onions'}",0.51,0.47,0.04,8
+"{'garlic', 'ginger'} -> {'rajma', 'basmati rice', 'onions'}",0.39,0.35,0.04,8
+"{'rajma'} -> {'garlic', 'ginger', 'onions'}",0.51,0.47,0.04,8
+"{'rajma'} -> {'garlic', 'tomatoes', 'ginger', 'onions'}",0.51,0.47,0.04,8
+"{'garlic', 'ginger'} -> {'rajma', 'basmati rice'}",0.39,0.35,0.04,8
+"{'rajma'} -> {'garlic', 'tomatoes', 'onions'}",0.51,0.47,0.04,8
+"{'potatoes', 'green chillies'} -> {'tamarind'}",0.6,0.56,0.04,10
+"{'basmati rice'} -> {'tomatoes', 'ginger', 'onions'}",0.17,0.13,0.04,9
+"{'coriander leaves'} -> {'green chillies', 'onions'}",0.32,0.28,0.04,21
+"{'garlic', 'tomatoes'} -> {'ginger', 'basmati rice'}",0.28,0.24,0.04,9
+"{'garlic', 'tomatoes'} -> {'ginger', 'basmati rice', 'onions'}",0.28,0.24,0.04,9
+"{'rajma'} -> {'garlic', 'tomatoes', 'ginger'}",0.51,0.47,0.04,8
+"{'basmati rice'} -> {'garlic', 'onions'}",0.17,0.13,0.04,9
+"{'basmati rice'} -> {'garlic', 'rajma', 'onions'}",0.16,0.12,0.04,8
+"{'basmati rice'} -> {'rajma', 'ginger', 'onions'}",0.16,0.12,0.04,8
+"{'basmati rice'} -> {'rajma', 'tomatoes', 'ginger'}",0.16,0.12,0.04,8
+"{'basmati rice'} -> {'rajma', 'tomatoes', 'onions'}",0.16,0.12,0.04,8
+"{'basmati rice'} -> {'garlic', 'rajma', 'ginger', 'onions'}",0.16,0.12,0.04,8
+"{'basmati rice'} -> {'garlic', 'rajma', 'tomatoes', 'ginger'}",0.16,0.12,0.04,8
+"{'tomatoes', 'onions'} -> {'basmati rice'}",0.42,0.38,0.04,24
+"{'basmati rice'} -> {'ginger', 'onions'}",0.17,0.13,0.04,9
+"{'tomatoes', 'garam masala'} -> {'coriander leaves'}",0.96,1.0,-0.04,15
+{'sugar'} -> {'milk'},0.43,0.47,-0.04,43
+"{'onions', 'coriander leaves'} -> {'tomatoes'}",0.37,0.42,-0.04,15
+"{'rajma'} -> {'tomatoes', 'ginger', 'onions'}",0.51,0.47,0.04,8
+"{'mustard seeds'} -> {'coconut', 'curry leaves'}",0.35,0.31,0.04,14
+"{'garlic', 'ginger'} -> {'rajma', 'tomatoes', 'basmati rice'}",0.39,0.35,0.04,8
+"{'garlic', 'ginger'} -> {'rajma', 'tomatoes', 'basmati rice', 'onions'}",0.39,0.35,0.04,8
+"{'garlic', 'tomatoes'} -> {'basmati rice', 'onions'}",0.29,0.24,0.04,9
+"{'ghee', 'basmati rice'} -> {'tomatoes', 'onions'}",0.49,0.44,0.04,15
+{'onions'} -> {'rajma'},0.11,0.08,0.04,8
+"{'basmati rice'} -> {'garlic', 'rajma', 'tomatoes'}",0.16,0.12,0.04,8
+"{'coriander leaves', 'garam masala'} -> {'tomatoes'}",0.96,1.0,-0.04,15
+"{'onions', 'garam masala'} -> {'tomatoes'}",0.96,1.0,-0.04,15
+{'garlic'} -> {'ginger'},0.51,0.47,0.04,23
+"{'basmati rice'} -> {'rajma', 'ginger'}",0.16,0.12,0.04,8
+"{'basmati rice'} -> {'garlic', 'rajma', 'ginger'}",0.16,0.12,0.04,8
+"{'onions'} -> {'wheat flour', 'ghee'}",0.14,0.18,-0.04,18
+"{'tamarind'} -> {'potatoes', 'coriander leaves'}",0.27,0.31,-0.04,9
+"{'basmati rice'} -> {'tomatoes', 'ginger'}",0.17,0.13,0.04,9
+"{'basmati rice'} -> {'garlic', 'rajma', 'tomatoes', 'onions'}",0.16,0.12,0.04,8
+"{'basmati rice'} -> {'rajma', 'tomatoes', 'ginger', 'onions'}",0.16,0.12,0.04,8
+"{'ginger', 'basmati rice', 'onions'} -> {'garlic', 'rajma'}",0.93,0.89,0.04,8
+"{'basmati rice'} -> {'tomatoes', 'ginger', 'onions', 'garlic', 'rajma'}",0.16,0.12,0.04,8
+"{'tomatoes', 'onions'} -> {'garlic', 'ginger'}",0.39,0.36,0.04,23
+"{'basmati rice'} -> {'rajma', 'tomatoes'}",0.16,0.12,0.04,8
+"{'garam masala', 'coriander leaves'} -> {'tomatoes', 'onions'}",0.96,1.0,-0.04,15
+"{'tomatoes', 'onions'} -> {'ginger'}",0.4,0.36,0.04,23
+"{'green chillies', 'onions'} -> {'coriander leaves'}",0.62,0.58,0.04,21
+"{'tomatoes', 'ginger', 'basmati rice'} -> {'garlic', 'rajma'}",0.93,0.89,0.04,8
+"{'ginger', 'basmati rice', 'onions'} -> {'rajma', 'tomatoes'}",0.93,0.89,0.04,8
+"{'tomatoes', 'ginger', 'basmati rice', 'onions'} -> {'garlic', 'rajma'}",0.93,0.89,0.04,8
+"{'ginger', 'basmati rice', 'onions'} -> {'garlic', 'rajma', 'tomatoes'}",0.93,0.89,0.04,8
+"{'tamarind'} -> {'onions', 'potatoes', 'coriander leaves'}",0.27,0.31,-0.04,9
+"{'onions'} -> {'tamarind', 'green chillies'}",0.18,0.15,0.04,15
+"{'onions'} -> {'tamarind', 'green chillies', 'coriander leaves'}",0.18,0.14,0.04,14
+{'coconut oil'} -> {'curry leaves'},0.61,0.57,0.04,13
+"{'tomatoes', 'onions'} -> {'garlic', 'ginger', 'basmati rice'}",0.18,0.14,0.04,9
+"{'ginger', 'basmati rice', 'onions'} -> {'rajma'}",0.93,0.89,0.04,8
+"{'tomatoes', 'ginger', 'basmati rice'} -> {'rajma'}",0.93,0.89,0.04,8
+"{'tomatoes', 'ginger', 'basmati rice', 'onions'} -> {'rajma'}",0.93,0.89,0.04,8
+"{'onions'} -> {'wheat flour', 'ghee', 'tomatoes'}",0.14,0.18,-0.04,18
+"{'garlic'} -> {'rajma', 'onions'}",0.2,0.16,0.04,8
+"{'garlic', 'tomatoes', 'onions'} -> {'ginger', 'basmati rice'}",0.34,0.3,0.04,9
+"{'tomatoes', 'garam masala'} -> {'onions', 'coriander leaves'}",0.96,1.0,-0.04,15
+"{'green chillies'} -> {'onions', 'coriander leaves'}",0.33,0.29,0.04,21
+"{'garlic'} -> {'rajma', 'tomatoes'}",0.21,0.16,0.04,8
+"{'garlic'} -> {'rajma', 'ginger'}",0.2,0.16,0.04,8
+"{'garlic'} -> {'rajma', 'ginger', 'onions'}",0.2,0.16,0.04,8
+"{'ghee', 'basmati rice', 'onions'} -> {'tomatoes'}",0.98,0.94,0.04,15
+"{'tomatoes'} -> {'garlic', 'rajma'}",0.14,0.1,0.04,8
+"{'basmati rice'} -> {'garlic', 'tomatoes'}",0.17,0.13,0.04,9
+"{'garlic'} -> {'rajma', 'tomatoes', 'ginger'}",0.2,0.16,0.04,8
+"{'garlic'} -> {'rajma', 'tomatoes', 'onions'}",0.2,0.16,0.04,8
+"{'garlic'} -> {'rajma', 'tomatoes', 'ginger', 'onions'}",0.2,0.16,0.04,8
+{'hair oil'} -> {'face cream'},0.45,0.41,0.04,7
+"{'onions'} -> {'tamarind', 'coriander leaves'}",0.18,0.14,0.04,14
+"{'garam masala', 'coriander leaves'} -> {'onions'}",0.96,1.0,-0.04,15
+"{'rajma'} -> {'garlic', 'ginger'}",0.51,0.47,0.04,8
+"{'rajma'} -> {'ginger', 'onions'}",0.51,0.47,0.04,8
+"{'rajma'} -> {'tomatoes', 'onions'}",0.51,0.47,0.04,8
+"{'basmati rice'} -> {'rajma', 'onions'}",0.16,0.12,0.04,8
+{'coconut oil'} -> {'mustard seeds'},0.61,0.57,0.04,13
+"{'basmati rice'} -> {'garlic', 'rajma'}",0.16,0.12,0.04,8
+{'green chillies'} -> {'onions'},0.54,0.5,0.04,36
+"{'garlic', 'tomatoes', 'onions'} -> {'basmati rice'}",0.34,0.3,0.04,9
+"{'basmati rice'} -> {'garlic', 'tomatoes', 'onions'}",0.17,0.13,0.04,9
+{'green chillies'} -> {'tomatoes'},0.2,0.24,-0.04,17
+{'coriander leaves'} -> {'tomatoes'},0.27,0.3,-0.04,23
+"{'tomatoes'} -> {'garlic', 'rajma', 'ginger'}",0.14,0.1,0.04,8
+"{'tomatoes'} -> {'garlic', 'rajma', 'onions'}",0.14,0.1,0.04,8
+"{'tomatoes'} -> {'rajma', 'ginger', 'onions'}",0.14,0.1,0.04,8
+{'ghee'} -> {'tomatoes'},0.2,0.24,-0.04,27
+"{'tomatoes'} -> {'garlic', 'rajma', 'ginger', 'onions'}",0.14,0.1,0.04,8
+"{'garlic', 'tomatoes'} -> {'basmati rice'}",0.29,0.24,0.04,9
+{'ghee'} -> {'sugar'},0.32,0.27,0.05,30
+"{'namkeen', 'milk'} -> {'chai masala'}",0.95,0.9,0.05,9
+"{'garlic', 'tomatoes', 'ginger'} -> {'basmati rice'}",0.44,0.39,0.05,9
+"{'garlic', 'ginger'} -> {'rajma', 'tomatoes'}",0.4,0.35,0.05,8
+{'wheat flour'} -> {'ghee'},0.52,0.57,-0.05,32
+"{'sugar'} -> {'milk', 'coffee powder'}",0.16,0.21,-0.05,19
+"{'tomatoes', 'onions'} -> {'rajma'}",0.18,0.12,0.05,8
+"{'tomatoes', 'ginger', 'basmati rice', 'onions'} -> {'garlic'}",0.95,1.0,-0.05,9
+"{'tomatoes', 'ginger', 'basmati rice'} -> {'garlic'}",0.95,1.0,-0.05,9
+"{'ginger', 'basmati rice', 'onions'} -> {'garlic'}",0.95,1.0,-0.05,9
+"{'ginger', 'basmati rice'} -> {'garlic'}",0.95,0.9,0.05,9
+"{'tomatoes', 'ginger'} -> {'garlic', 'onions'}",0.95,1.0,-0.05,23
+"{'garlic', 'onions'} -> {'tomatoes', 'ginger'}",0.72,0.77,-0.05,23
+"{'tomatoes', 'ginger', 'basmati rice'} -> {'garlic', 'onions'}",0.95,1.0,-0.05,9
+"{'ginger', 'basmati rice'} -> {'garlic', 'onions'}",0.95,0.9,0.05,9
+"{'garlic', 'ginger'} -> {'rajma'}",0.4,0.35,0.05,8
+"{'garlic', 'tomatoes', 'ginger'} -> {'basmati rice', 'onions'}",0.44,0.39,0.05,9
+"{'basmati rice', 'onions'} -> {'garlic', 'tomatoes', 'ginger'}",0.41,0.36,0.05,9
+"{'garlic', 'rajma', 'tomatoes'} -> {'basmati rice', 'onions'}",0.95,1.0,-0.05,8
+"{'ghee', 'methi leaves'} -> {'curd', 'wheat flour'}",0.95,1.0,-0.05,4
+"{'wheat flour', 'tomatoes'} -> {'ghee'}",0.62,0.67,-0.05,18
+"{'tomatoes', 'ginger', 'onions'} -> {'garlic', 'basmati rice'}",0.44,0.39,0.05,9
+"{'green chillies'} -> {'tamarind', 'onions'}",0.26,0.21,0.05,15
+"{'ginger', 'basmati rice'} -> {'garlic', 'tomatoes'}",0.95,0.9,0.05,9
+{'basmati rice'} -> {'mustard seeds'},0.26,0.2,0.05,14
+"{'garlic', 'onions'} -> {'ginger'}",0.72,0.77,-0.05,23
+"{'tomatoes', 'onions'} -> {'garlic', 'rajma', 'ginger', 'basmati rice'}",0.17,0.12,0.05,8
+"{'tomatoes', 'onions'} -> {'rajma', 'ginger', 'basmati rice'}",0.17,0.12,0.05,8
+"{'tomatoes', 'onions'} -> {'garlic', 'rajma', 'basmati rice'}",0.17,0.12,0.05,8
+"{'tomatoes', 'onions'} -> {'garlic', 'rajma', 'ginger'}",0.18,0.12,0.05,8
+"{'tomatoes', 'onions'} -> {'rajma', 'ginger'}",0.18,0.12,0.05,8
+"{'tomatoes', 'onions'} -> {'ginger', 'basmati rice'}",0.19,0.14,0.05,9
+{'basmati rice'} -> {'rajma'},0.18,0.13,0.05,9
+"{'tomatoes', 'basmati rice', 'onions'} -> {'garlic', 'ginger'}",0.43,0.38,0.05,9
+"{'garlic', 'rajma', 'tomatoes'} -> {'basmati rice'}",0.95,1.0,-0.05,8
+"{'garlic', 'rajma', 'tomatoes'} -> {'ginger', 'basmati rice', 'onions'}",0.95,1.0,-0.05,8
+"{'garlic', 'rajma', 'tomatoes'} -> {'ginger', 'basmati rice'}",0.95,1.0,-0.05,8
+{'basmati rice'} -> {'ghee'},0.44,0.49,-0.05,34
+{'garlic'} -> {'green chillies'},0.32,0.37,-0.05,18
+"{'tomatoes'} -> {'wheat flour', 'ghee', 'onions'}",0.18,0.23,-0.05,18
+{'ghee'} -> {'cardamom'},0.25,0.2,0.05,22
+"{'ginger', 'basmati rice'} -> {'garlic', 'tomatoes', 'onions'}",0.95,0.9,0.05,9
+"{'garlic', 'onions'} -> {'rajma', 'tomatoes', 'ginger', 'basmati rice'}",0.32,0.27,0.05,8
+"{'garlic', 'onions'} -> {'rajma', 'tomatoes', 'basmati rice'}",0.32,0.27,0.05,8
+"{'garlic', 'onions'} -> {'rajma', 'ginger', 'basmati rice'}",0.32,0.27,0.05,8
+"{'wheat flour', 'tomatoes'} -> {'ghee', 'onions'}",0.62,0.67,-0.05,18
+"{'ginger', 'basmati rice', 'onions'} -> {'garlic', 'tomatoes'}",0.95,1.0,-0.05,9
+"{'tomatoes', 'onions'} -> {'garlic', 'rajma'}",0.18,0.12,0.05,8
+"{'potatoes', 'green chillies', 'onions'} -> {'tamarind'}",0.61,0.56,0.05,10
+"{'tomatoes', 'onions'} -> {'wheat flour', 'ghee'}",0.23,0.28,-0.05,18
+{'tomatoes'} -> {'onions'},0.78,0.83,-0.05,64
+"{'garlic', 'ginger'} -> {'rajma', 'tomatoes', 'onions'}",0.4,0.35,0.05,8
+"{'tamarind', 'green chillies', 'onions'} -> {'coriander leaves'}",0.99,0.93,0.05,14
+"{'potatoes'} -> {'green chillies', 'onions'}",0.5,0.45,0.05,18
+"{'wheat flour', 'methi leaves'} -> {'curd'}",0.95,1.0,-0.05,4
+{'milk'} -> {'namkeen'},0.19,0.14,0.05,10
+"{'ghee', 'methi leaves'} -> {'curd'}",0.95,1.0,-0.05,4
+"{'garlic', 'basmati rice'} -> {'tomatoes'}",0.95,1.0,-0.05,9
+"{'wheat flour', 'onions'} -> {'tomatoes'}",0.95,1.0,-0.05,25
+"{'basmati rice', 'onions'} -> {'garlic', 'ginger'}",0.41,0.36,0.05,9
+"{'green chillies'} -> {'garlic', 'tomatoes'}",0.18,0.24,-0.05,17
+{'curry leaves'} -> {'basmati rice'},0.28,0.23,0.05,7
+"{'wheat flour', 'methi leaves'} -> {'curd', 'ghee'}",0.95,1.0,-0.05,4
+"{'garlic', 'ginger'} -> {'rajma', 'onions'}",0.4,0.35,0.05,8
+"{'ghee', 'basmati rice'} -> {'tomatoes'}",0.5,0.44,0.05,15
+"{'ghee'} -> {'sugar', 'cardamom'}",0.24,0.19,0.05,21
+"{'garlic', 'basmati rice'} -> {'tomatoes', 'onions'}",0.95,1.0,-0.05,9
+"{'sugar', 'ghee'} -> {'cardamom'}",0.75,0.7,0.05,21
+"{'tomatoes', 'onions'} -> {'rajma', 'basmati rice'}",0.17,0.12,0.05,8
+{'tamarind'} -> {'green chillies'},0.5,0.55,-0.05,16
+{'basmati rice'} -> {'garlic'},0.18,0.13,0.05,9
+"{'tomatoes', 'basmati rice'} -> {'ghee', 'onions'}",0.55,0.6,-0.05,15
+"{'garlic', 'onions'} -> {'rajma', 'basmati rice'}",0.32,0.27,0.05,8
+{'basmati rice'} -> {'curry leaves'},0.15,0.1,0.05,7
+"{'coconut', 'mustard seeds'} -> {'curry leaves'}",0.98,0.93,0.05,14
+"{'semolina', 'sugar'} -> {'cardamom'}",0.95,1.0,-0.05,9
+"{'garlic', 'basmati rice'} -> {'onions'}",0.95,1.0,-0.05,9
+{'sugar'} -> {'coffee powder'},0.16,0.21,-0.05,19
+"{'tomatoes'} -> {'wheat flour', 'ghee'}",0.18,0.23,-0.05,18
+"{'ghee'} -> {'tomatoes', 'onions'}",0.19,0.24,-0.05,27
+{'mustard seeds'} -> {'basmati rice'},0.37,0.31,0.06,14
+"{'tomatoes', 'potatoes'} -> {'onions'}",0.94,1.0,-0.06,21
+"{'ghee'} -> {'curd', 'methi leaves'}",0.1,0.04,0.06,4
+"{'garlic', 'tomatoes', 'basmati rice'} -> {'rajma', 'ginger', 'onions'}",0.95,0.89,0.06,8
+"{'garlic', 'tomatoes', 'basmati rice'} -> {'rajma', 'ginger'}",0.95,0.89,0.06,8
+"{'rajma', 'tomatoes'} -> {'garlic', 'ginger', 'basmati rice'}",0.95,0.89,0.06,8
+"{'garlic', 'tomatoes', 'basmati rice', 'onions'} -> {'rajma', 'ginger'}",0.95,0.89,0.06,8
+"{'garlic', 'basmati rice', 'onions'} -> {'rajma', 'ginger'}",0.95,0.89,0.06,8
+"{'garlic', 'tomatoes', 'ginger', 'onions'} -> {'basmati rice'}",0.45,0.39,0.06,9
+{'coconut'} -> {'mustard seeds'},0.26,0.32,-0.06,15
+"{'garlic', 'onions'} -> {'rajma'}",0.33,0.27,0.06,8
+{'coriander leaves'} -> {'tamarind'},0.24,0.18,0.06,14
+"{'garlic', 'tomatoes', 'onions'} -> {'rajma', 'basmati rice'}",0.33,0.27,0.06,8
+"{'garlic', 'ginger', 'onions'} -> {'basmati rice'}",0.45,0.39,0.06,9
+"{'rajma', 'tomatoes'} -> {'garlic', 'ginger', 'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'garlic', 'basmati rice', 'onions'} -> {'rajma', 'tomatoes', 'ginger'}",0.95,0.89,0.06,8
+"{'milk'} -> {'namkeen', 'chai masala'}",0.18,0.12,0.06,9
+"{'rajma', 'tomatoes'} -> {'ginger', 'basmati rice'}",0.95,0.89,0.06,8
+"{'garlic', 'rajma'} -> {'ginger', 'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'tomatoes', 'basmati rice'} -> {'garlic', 'ginger'}",0.42,0.36,0.06,9
+{'potatoes'} -> {'green chillies'},0.51,0.45,0.06,18
+"{'basmati rice', 'onions'} -> {'garlic', 'tomatoes'}",0.42,0.36,0.06,9
+"{'garlic', 'rajma'} -> {'basmati rice'}",0.95,0.89,0.06,8
+"{'rajma'} -> {'garlic', 'tomatoes'}",0.53,0.47,0.06,8
+{'tomatoes'} -> {'wheat flour'},0.29,0.35,-0.06,27
+"{'ginger', 'onions'} -> {'garlic', 'tomatoes', 'basmati rice'}",0.43,0.38,0.06,9
+"{'coriander leaves'} -> {'tamarind', 'onions'}",0.24,0.18,0.06,14
+"{'garlic', 'tomatoes'} -> {'rajma', 'onions'}",0.28,0.22,0.06,8
+"{'potatoes'} -> {'tamarind', 'green chillies', 'onions'}",0.31,0.25,0.06,10
+"{'coriander leaves'} -> {'tamarind', 'green chillies', 'onions'}",0.24,0.18,0.06,14
+"{'coriander leaves'} -> {'tamarind', 'green chillies'}",0.24,0.18,0.06,14
+"{'green chillies', 'onions'} -> {'tamarind'}",0.48,0.42,0.06,15
+"{'tamarind', 'potatoes'} -> {'green chillies', 'onions'}",0.97,0.91,0.06,10
+"{'rajma', 'tomatoes'} -> {'basmati rice'}",0.95,0.89,0.06,8
+"{'green chillies'} -> {'tamarind', 'coriander leaves'}",0.25,0.19,0.06,14
+"{'tomatoes', 'basmati rice', 'onions'} -> {'ghee'}",0.56,0.62,-0.06,15
+{'green chillies'} -> {'besan'},0.22,0.17,0.06,12
+"{'tomatoes', 'basmati rice', 'onions'} -> {'garlic'}",0.44,0.38,0.06,9
+"{'basmati rice', 'onions'} -> {'garlic'}",0.42,0.36,0.06,9
+{'milk'} -> {'chai masala'},0.28,0.22,0.06,16
+"{'rajma', 'tomatoes'} -> {'garlic', 'basmati rice'}",0.95,0.89,0.06,8
+"{'garlic', 'tomatoes', 'basmati rice'} -> {'rajma', 'onions'}",0.95,0.89,0.06,8
+"{'tamarind', 'green chillies'} -> {'onions'}",1.0,0.94,0.06,15
+"{'tomatoes', 'onions'} -> {'garlic'}",0.53,0.47,0.06,30
+"{'incense sticks'} -> {'coconut', 'camphor'}",0.48,0.42,0.06,11
+"{'garlic', 'tomatoes'} -> {'rajma', 'ginger'}",0.28,0.22,0.06,8
+"{'potatoes'} -> {'tamarind', 'green chillies'}",0.31,0.25,0.06,10
+"{'garlic', 'tomatoes', 'basmati rice', 'onions'} -> {'rajma'}",0.95,0.89,0.06,8
+"{'garlic', 'onions'} -> {'rajma', 'tomatoes', 'ginger'}",0.33,0.27,0.06,8
+"{'garlic', 'onions'} -> {'rajma', 'ginger'}",0.33,0.27,0.06,8
+{'coconut'} -> {'jaggery'},0.17,0.11,0.06,5
+"{'garlic', 'rajma'} -> {'tomatoes', 'ginger', 'basmati rice'}",0.95,0.89,0.06,8
+"{'garlic', 'rajma'} -> {'tomatoes', 'ginger', 'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'rajma', 'tomatoes'} -> {'ginger', 'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'tomatoes', 'ginger'} -> {'basmati rice'}",0.45,0.39,0.06,9
+"{'green chillies'} -> {'onions', 'tamarind', 'coriander leaves'}",0.25,0.19,0.06,14
+"{'garlic', 'rajma'} -> {'ginger', 'basmati rice'}",0.95,0.89,0.06,8
+"{'garlic', 'rajma'} -> {'tomatoes', 'basmati rice'}",0.95,0.89,0.06,8
+"{'tamarind', 'potatoes'} -> {'green chillies'}",0.97,0.91,0.06,10
+"{'tomatoes', 'basmati rice'} -> {'garlic', 'ginger', 'onions'}",0.42,0.36,0.06,9
+"{'garlic', 'ginger', 'onions'} -> {'tomatoes', 'basmati rice'}",0.45,0.39,0.06,9
+"{'garlic', 'tomatoes'} -> {'rajma', 'basmati rice', 'onions'}",0.27,0.22,0.06,8
+"{'garlic', 'tomatoes'} -> {'rajma', 'ginger', 'basmati rice'}",0.27,0.22,0.06,8
+"{'garlic', 'tomatoes'} -> {'rajma', 'ginger', 'onions'}",0.28,0.22,0.06,8
+"{'onions', 'tomatoes', 'coriander leaves'} -> {'garam masala'}",0.94,1.0,-0.06,15
+"{'ginger', 'onions'} -> {'garlic', 'basmati rice'}",0.43,0.38,0.06,9
+"{'garlic', 'basmati rice', 'onions'} -> {'rajma'}",0.95,0.89,0.06,8
+"{'garlic', 'basmati rice', 'onions'} -> {'rajma', 'tomatoes'}",0.95,0.89,0.06,8
+{'wheat flour'} -> {'onions'},0.39,0.45,-0.06,25
+{'turmeric'} -> {'onions'},0.45,0.38,0.06,15
+"{'rajma', 'tomatoes'} -> {'garlic', 'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'garlic', 'tomatoes'} -> {'rajma', 'ginger', 'basmati rice', 'onions'}",0.27,0.22,0.06,8
+"{'garlic', 'tomatoes', 'onions'} -> {'rajma', 'ginger', 'basmati rice'}",0.33,0.27,0.06,8
+"{'garlic', 'tomatoes'} -> {'rajma', 'basmati rice'}",0.27,0.22,0.06,8
+"{'basmati rice', 'onions'} -> {'ghee', 'tomatoes'}",0.54,0.6,-0.06,15
+"{'garlic', 'onions'} -> {'rajma', 'tomatoes'}",0.33,0.27,0.06,8
+"{'ghee'} -> {'curd', 'wheat flour', 'methi leaves'}",0.1,0.04,0.06,4
+"{'onions', 'coriander leaves'} -> {'green chillies'}",0.64,0.58,0.06,21
+{'bread'} -> {'milk'},0.58,0.52,0.06,15
+"{'green chillies', 'coriander leaves'} -> {'onions'}",0.53,0.47,0.06,21
+"{'garlic', 'rajma'} -> {'tomatoes', 'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'tomatoes', 'ginger'} -> {'basmati rice', 'onions'}",0.45,0.39,0.06,9
+"{'tamarind', 'green chillies', 'onions'} -> {'potatoes', 'coriander leaves'}",0.54,0.6,-0.06,9
+"{'garlic', 'tomatoes', 'basmati rice'} -> {'rajma'}",0.95,0.89,0.06,8
+"{'rajma', 'tomatoes'} -> {'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'garlic', 'rajma'} -> {'basmati rice', 'onions'}",0.95,0.89,0.06,8
+"{'tamarind'} -> {'potatoes', 'green chillies'}",0.27,0.34,-0.07,10
+"{'coconut', 'camphor'} -> {'incense sticks'}",0.86,0.79,0.07,11
+"{'rajma', 'onions'} -> {'tomatoes', 'ginger'}",0.93,1.0,-0.07,8
+{'ghee'} -> {'methi leaves'},0.1,0.04,0.07,4
+"{'tomatoes', 'ginger'} -> {'rajma', 'basmati rice'}",0.42,0.35,0.07,8
+"{'garlic', 'tomatoes', 'onions'} -> {'rajma', 'ginger'}",0.34,0.27,0.07,8
+{'ghee'} -> {'curd'},0.28,0.21,0.07,24
+"{'garlic', 'basmati rice'} -> {'ginger'}",0.93,1.0,-0.07,9
+"{'rajma', 'onions'} -> {'ginger'}",0.93,1.0,-0.07,8
+"{'sugar', 'milk'} -> {'coffee powder'}",0.37,0.44,-0.07,19
+"{'wheat flour'} -> {'tomatoes', 'onions'}",0.37,0.45,-0.07,25
+"{'basmati rice', 'onions'} -> {'tomatoes', 'ginger'}",0.43,0.36,0.07,9
+"{'onions'} -> {'green chillies', 'besan'}",0.16,0.09,0.07,9
+"{'wheat flour', 'tomatoes'} -> {'onions'}",1.0,0.93,0.07,25
+"{'onions', 'coriander leaves'} -> {'tomatoes', 'garam masala'}",0.35,0.42,-0.07,15
+{'chai masala'} -> {'namkeen'},0.45,0.38,0.07,9
+"{'tomatoes', 'basmati rice'} -> {'garlic'}",0.43,0.36,0.07,9
+"{'garlic', 'basmati rice'} -> {'tomatoes', 'ginger'}",0.93,1.0,-0.07,9
+"{'tamarind'} -> {'potatoes', 'green chillies', 'onions'}",0.27,0.34,-0.07,10
+"{'rajma', 'onions'} -> {'garlic', 'tomatoes'}",0.93,1.0,-0.07,8
+"{'basmati rice', 'onions'} -> {'ginger'}",0.43,0.36,0.07,9
+"{'tomatoes', 'ginger'} -> {'rajma', 'basmati rice', 'onions'}",0.42,0.35,0.07,8
+{'milk'} -> {'coffee powder'},0.19,0.26,-0.07,19
+{'namkeen'} -> {'milk'},0.62,0.56,0.07,10
+"{'tomatoes', 'ginger'} -> {'garlic', 'rajma', 'basmati rice'}",0.42,0.35,0.07,8
+"{'garlic', 'tomatoes', 'onions'} -> {'rajma'}",0.34,0.27,0.07,8
+"{'rajma', 'onions'} -> {'tomatoes'}",0.93,1.0,-0.07,8
+"{'green chillies', 'onions'} -> {'potatoes'}",0.43,0.5,-0.07,18
+"{'tomatoes', 'ginger', 'onions'} -> {'basmati rice'}",0.47,0.39,0.07,9
+"{'tomatoes', 'ginger'} -> {'garlic', 'rajma', 'basmati rice', 'onions'}",0.42,0.35,0.07,8
+"{'wheat flour', 'toor dal'} -> {'basmati rice'}",0.95,0.89,0.07,16
+{'kumkum'} -> {'camphor'},0.47,0.54,-0.07,7
+"{'garlic', 'basmati rice'} -> {'tomatoes', 'ginger', 'onions'}",0.93,1.0,-0.07,9
+"{'ghee', 'onions'} -> {'tomatoes'}",0.97,0.9,0.07,27
+"{'rajma', 'onions'} -> {'garlic'}",0.93,1.0,-0.07,8
+"{'milk'} -> {'sugar', 'coffee powder'}",0.19,0.26,-0.07,19
+"{'garlic', 'tomatoes'} -> {'rajma'}",0.29,0.22,0.07,8
+"{'curd', 'methi leaves'} -> {'wheat flour'}",0.93,1.0,-0.07,4
+"{'curd', 'methi leaves'} -> {'ghee'}",0.93,1.0,-0.07,4
+{'onions'} -> {'besan'},0.16,0.09,0.07,9
+"{'wheat flour', 'basmati rice'} -> {'toor dal'}",0.95,0.89,0.07,16
+"{'onions'} -> {'ghee', 'tomatoes'}",0.19,0.26,-0.07,27
+"{'onions', 'coriander leaves'} -> {'garam masala'}",0.35,0.42,-0.07,15
+"{'tomatoes', 'basmati rice'} -> {'garlic', 'onions'}",0.43,0.36,0.07,9
+"{'chai masala'} -> {'namkeen', 'milk'}",0.45,0.38,0.07,9
+{'ghee'} -> {'onions'},0.2,0.27,-0.07,30
+"{'garlic', 'basmati rice'} -> {'ginger', 'onions'}",0.93,1.0,-0.07,9
+"{'rajma', 'onions'} -> {'garlic', 'tomatoes', 'ginger'}",0.93,1.0,-0.07,8
+"{'rajma', 'onions'} -> {'garlic', 'ginger'}",0.93,1.0,-0.07,8
+"{'curd', 'methi leaves'} -> {'wheat flour', 'ghee'}",0.93,1.0,-0.07,4
+{'curd'} -> {'wheat flour'},0.31,0.25,0.07,13
+{'toilet cleaner'} -> {'phenyl'},0.43,0.5,-0.07,10
+"{'mustard seeds'} -> {'coconut oil', 'curry leaves'}",0.36,0.29,0.07,13
+"{'ghee'} -> {'wheat flour', 'methi leaves'}",0.1,0.04,0.07,4
+"{'potatoes'} -> {'tamarind', 'green chillies', 'coriander leaves'}",0.31,0.23,0.08,9
+"{'tomatoes', 'ginger'} -> {'garlic', 'rajma', 'onions'}",0.43,0.35,0.08,8
+{'besan'} -> {'green chillies'},0.4,0.32,0.08,12
+{'rajma'} -> {'onions'},0.55,0.47,0.08,8
+"{'green chillies', 'onions'} -> {'tamarind', 'coriander leaves'}",0.47,0.39,0.08,14
+"{'ginger', 'onions'} -> {'tomatoes', 'basmati rice'}",0.46,0.38,0.08,9
+"{'onions', 'garam masala'} -> {'tomatoes', 'coriander leaves'}",0.92,1.0,-0.08,15
+{'ginger'} -> {'tomatoes'},0.62,0.7,-0.08,23
+"{'tamarind', 'green chillies'} -> {'potatoes'}",0.54,0.62,-0.08,10
+"{'potatoes'} -> {'tamarind', 'coriander leaves'}",0.31,0.23,0.08,9
+"{'onions', 'garam masala'} -> {'coriander leaves'}",0.92,1.0,-0.08,15
+"{'tomatoes', 'ginger'} -> {'garlic', 'rajma'}",0.43,0.35,0.08,8
+"{'tomatoes', 'basmati rice', 'onions'} -> {'rajma', 'ginger'}",0.42,0.33,0.08,8
+"{'basmati rice', 'onions'} -> {'garlic', 'rajma', 'ginger'}",0.4,0.32,0.08,8
+"{'ghee', 'onions'} -> {'wheat flour'}",0.68,0.6,0.08,18
+"{'tomatoes', 'basmati rice', 'onions'} -> {'ginger'}",0.45,0.38,0.08,9
+"{'coconut'} -> {'camphor', 'kumkum'}",0.16,0.09,0.08,4
+"{'ghee', 'toor dal'} -> {'basmati rice'}",0.93,0.85,0.08,17
+{'potatoes'} -> {'onions'},0.69,0.78,-0.08,31
+"{'tomatoes', 'coriander leaves'} -> {'garlic'}",0.69,0.61,0.08,14
+"{'coconut'} -> {'incense sticks', 'kumkum'}",0.16,0.09,0.08,4
+{'mustard seeds'} -> {'curry leaves'},0.55,0.47,0.08,21
+{'toor dal'} -> {'wheat flour'},0.51,0.43,0.08,18
+"{'ginger', 'onions'} -> {'basmati rice'}",0.46,0.38,0.08,9
+{'ginger'} -> {'green chillies'},0.29,0.36,-0.08,12
+"{'basmati rice', 'onions'} -> {'rajma'}",0.4,0.32,0.08,8
+"{'tomatoes', 'ginger'} -> {'rajma'}",0.43,0.35,0.08,8
+"{'tomatoes', 'basmati rice', 'onions'} -> {'rajma'}",0.42,0.33,0.08,8
+"{'onions'} -> {'tomatoes', 'potatoes'}",0.13,0.21,-0.08,21
+"{'ghee'} -> {'curd', 'wheat flour'}",0.18,0.1,0.08,11
+"{'garlic', 'tomatoes', 'ginger'} -> {'rajma', 'basmati rice', 'onions'}",0.43,0.35,0.08,8
+"{'ghee', 'onions'} -> {'wheat flour', 'tomatoes'}",0.68,0.6,0.08,18
+"{'tamarind', 'onions'} -> {'green chillies', 'coriander leaves'}",0.96,0.88,0.08,14
+"{'tomatoes', 'ginger', 'onions'} -> {'garlic', 'rajma', 'basmati rice'}",0.43,0.35,0.08,8
+"{'basmati rice', 'onions'} -> {'rajma', 'ginger'}",0.4,0.32,0.08,8
+{'mustard seeds'} -> {'coconut oil'},0.37,0.29,0.08,13
+"{'tomatoes', 'ginger'} -> {'rajma', 'onions'}",0.43,0.35,0.08,8
+"{'potatoes'} -> {'onions', 'green chillies', 'coriander leaves'}",0.31,0.23,0.08,9
+"{'tamarind', 'onions'} -> {'coriander leaves'}",0.96,0.88,0.08,14
+"{'tomatoes', 'basmati rice', 'onions'} -> {'garlic', 'rajma', 'ginger'}",0.42,0.33,0.08,8
+"{'basmati rice', 'onions'} -> {'rajma', 'tomatoes', 'ginger'}",0.4,0.32,0.08,8
+"{'basmati rice', 'onions'} -> {'garlic', 'rajma', 'tomatoes', 'ginger'}",0.4,0.32,0.08,8
+"{'tomatoes', 'green chillies'} -> {'garlic'}",0.92,1.0,-0.08,17
+"{'basmati rice', 'onions'} -> {'rajma', 'tomatoes'}",0.4,0.32,0.08,8
+{'wheat flour'} -> {'curd'},0.32,0.23,0.08,13
+{'garam masala'} -> {'onions'},0.54,0.62,-0.08,15
+"{'basmati rice', 'onions'} -> {'garlic', 'rajma'}",0.4,0.32,0.08,8
+{'onions'} -> {'potatoes'},0.23,0.3,-0.08,31
+"{'potatoes'} -> {'onions', 'tamarind', 'green chillies', 'coriander leaves'}",0.31,0.23,0.08,9
+"{'potatoes'} -> {'onions', 'tamarind', 'coriander leaves'}",0.31,0.23,0.08,9
+"{'tomatoes', 'basmati rice', 'onions'} -> {'garlic', 'rajma'}",0.42,0.33,0.08,8
+{'face cream'} -> {'hair oil'},0.41,0.33,0.08,7
+"{'potatoes'} -> {'green chillies', 'coriander leaves'}",0.31,0.23,0.08,9
+"{'tamarind', 'green chillies'} -> {'potatoes', 'onions'}",0.54,0.62,-0.08,10
+"{'garlic', 'tomatoes', 'ginger'} -> {'rajma', 'basmati rice'}",0.43,0.35,0.08,8
+"{'tomatoes', 'ginger', 'onions'} -> {'rajma', 'basmati rice'}",0.43,0.35,0.08,8
+"{'basmati rice', 'onions'} -> {'garlic', 'rajma', 'tomatoes'}",0.4,0.32,0.08,8
+{'incense sticks'} -> {'coconut'},0.58,0.5,0.08,13
+{'tomatoes'} -> {'ghee'},0.27,0.35,-0.08,27
+{'onions'} -> {'ghee'},0.2,0.29,-0.09,30
+"{'garlic', 'ginger', 'basmati rice'} -> {'rajma', 'tomatoes', 'onions'}",0.97,0.89,0.09,8
+"{'garlic', 'ginger', 'basmati rice'} -> {'rajma', 'tomatoes'}",0.97,0.89,0.09,8
+"{'garlic', 'ginger', 'basmati rice', 'onions'} -> {'rajma', 'tomatoes'}",0.97,0.89,0.09,8
+"{'curd'} -> {'wheat flour', 'ghee'}",0.3,0.21,0.09,11
+"{'garlic', 'ginger', 'basmati rice', 'onions'} -> {'rajma'}",0.97,0.89,0.09,8
+"{'garlic', 'rajma'} -> {'onions'}",0.98,0.89,0.09,8
+"{'rajma', 'tomatoes'} -> {'onions'}",0.98,0.89,0.09,8
+"{'garlic', 'ginger', 'basmati rice'} -> {'rajma'}",0.97,0.89,0.09,8
+"{'tomatoes', 'ginger', 'onions', 'garlic', 'basmati rice'} -> {'rajma'}",0.97,0.89,0.09,8
+"{'garlic', 'tomatoes', 'ginger', 'basmati rice'} -> {'rajma'}",0.97,0.89,0.09,8
+"{'ginger', 'onions'} -> {'garlic', 'rajma', 'basmati rice'}",0.42,0.33,0.09,8
+"{'garlic', 'rajma'} -> {'tomatoes', 'ginger', 'onions'}",0.98,0.89,0.09,8
+"{'potatoes'} -> {'onions', 'coriander leaves'}",0.31,0.23,0.09,9
+"{'rajma', 'tomatoes'} -> {'garlic', 'ginger', 'onions'}",0.98,0.89,0.09,8
+"{'garlic', 'ginger', 'onions'} -> {'rajma', 'tomatoes', 'basmati rice'}",0.44,0.35,0.09,8
+"{'green chillies', 'coriander leaves'} -> {'tamarind'}",0.4,0.31,0.09,14
+"{'ginger', 'onions'} -> {'garlic', 'rajma', 'tomatoes', 'basmati rice'}",0.42,0.33,0.09,8
+"{'ginger', 'onions'} -> {'rajma', 'tomatoes', 'basmati rice'}",0.42,0.33,0.09,8
+"{'tomatoes', 'basmati rice'} -> {'rajma', 'ginger'}",0.41,0.32,0.09,8
+"{'tomatoes', 'basmati rice'} -> {'garlic', 'rajma', 'ginger', 'onions'}",0.41,0.32,0.09,8
+"{'tomatoes', 'basmati rice'} -> {'rajma', 'ginger', 'onions'}",0.41,0.32,0.09,8
+"{'tomatoes', 'basmati rice'} -> {'garlic', 'rajma', 'ginger'}",0.41,0.32,0.09,8
+"{'garlic', 'ginger', 'onions'} -> {'rajma', 'basmati rice'}",0.44,0.35,0.09,8
+"{'rajma', 'tomatoes'} -> {'ginger', 'onions'}",0.98,0.89,0.09,8
+"{'wheat flour'} -> {'ghee', 'tomatoes', 'onions'}",0.23,0.32,-0.09,18
+"{'garlic', 'rajma'} -> {'tomatoes', 'ginger'}",0.98,0.89,0.09,8
+"{'potatoes', 'onions'} -> {'tamarind'}",0.44,0.35,0.09,11
+"{'tomatoes', 'basmati rice'} -> {'ginger'}",0.45,0.36,0.09,9
+"{'wheat flour'} -> {'ghee', 'tomatoes'}",0.23,0.32,-0.09,18
+"{'wheat flour'} -> {'ghee', 'onions'}",0.23,0.32,-0.09,18
+"{'garlic', 'rajma'} -> {'ginger', 'onions'}",0.98,0.89,0.09,8
+"{'green chillies'} -> {'onions', 'besan'}",0.22,0.12,0.09,9
+"{'tomatoes'} -> {'ghee', 'onions'}",0.26,0.35,-0.09,27
+"{'tomatoes', 'basmati rice'} -> {'garlic', 'rajma', 'onions'}",0.41,0.32,0.09,8
+"{'tomatoes', 'basmati rice'} -> {'garlic', 'rajma'}",0.41,0.32,0.09,8
+{'kumkum'} -> {'jaggery'},0.4,0.31,0.09,4
+"{'incense sticks', 'camphor'} -> {'coconut'}",0.88,0.79,0.09,11
+"{'garlic', 'tomatoes', 'ginger', 'onions'} -> {'rajma', 'basmati rice'}",0.44,0.35,0.09,8
+"{'tamarind', 'potatoes', 'onions'} -> {'green chillies'}",1.0,0.91,0.09,10
+"{'garlic', 'ginger', 'basmati rice'} -> {'rajma', 'onions'}",0.97,0.89,0.09,8
+"{'green chillies', 'coriander leaves'} -> {'tamarind', 'onions'}",0.4,0.31,0.09,14
+{'potatoes'} -> {'coriander leaves'},0.34,0.25,0.09,10
+"{'tomatoes', 'basmati rice'} -> {'rajma'}",0.41,0.32,0.09,8
+{'tomatoes'} -> {'potatoes'},0.18,0.27,-0.09,21
+"{'basmati rice', 'onions'} -> {'ghee'}",0.55,0.64,-0.09,16
+{'milk'} -> {'sugar'},0.51,0.6,-0.09,43
+"{'kumkum'} -> {'coconut', 'camphor'}",0.4,0.31,0.09,4
+"{'kumkum'} -> {'coconut', 'incense sticks'}",0.4,0.31,0.09,4
+"{'onions', 'green chillies', 'coriander leaves'} -> {'tamarind'}",0.76,0.67,0.09,14
+{'namkeen'} -> {'chai masala'},0.59,0.5,0.09,9
+"{'tomatoes', 'basmati rice'} -> {'rajma', 'onions'}",0.41,0.32,0.09,8
+"{'ginger', 'onions'} -> {'rajma', 'basmati rice'}",0.42,0.33,0.09,8
+"{'rajma', 'tomatoes'} -> {'garlic', 'ginger'}",0.98,0.89,0.09,8
+"{'tomatoes', 'basmati rice'} -> {'ginger', 'onions'}",0.45,0.36,0.09,9
+"{'garlic'} -> {'tomatoes', 'green chillies'}",0.25,0.35,-0.09,17
+"{'onions', 'tamarind', 'green chillies', 'coriander leaves'} -> {'potatoes'}",0.55,0.64,-0.09,9
+{'aam panna mix'} -> {'mangoes'},0.48,0.39,0.09,7
+"{'curd'} -> {'wheat flour', 'ghee', 'methi leaves'}",0.17,0.08,0.09,4
+"{'onions', 'tamarind', 'coriander leaves'} -> {'potatoes'}",0.55,0.64,-0.09,9
+"{'tamarind', 'green chillies', 'coriander leaves'} -> {'potatoes'}",0.55,0.64,-0.09,9
+"{'garlic', 'rajma'} -> {'tomatoes', 'onions'}",0.98,0.89,0.09,8
+"{'curd'} -> {'wheat flour', 'methi leaves'}",0.17,0.08,0.09,4
+"{'curd'} -> {'ghee', 'methi leaves'}",0.17,0.08,0.09,4
+"{'onions', 'tamarind', 'coriander leaves'} -> {'green chillies', 'potatoes'}",0.55,0.64,-0.09,9
+"{'tamarind', 'green chillies', 'coriander leaves'} -> {'potatoes', 'onions'}",0.55,0.64,-0.09,9
+"{'rajma', 'tomatoes'} -> {'ginger'}",0.98,0.89,0.09,8
+"{'garlic', 'rajma'} -> {'ginger'}",0.98,0.89,0.09,8
+"{'namkeen'} -> {'chai masala', 'milk'}",0.59,0.5,0.09,9
+"{'garlic', 'tomatoes', 'ginger', 'basmati rice'} -> {'rajma', 'onions'}",0.97,0.89,0.09,8
+"{'chai masala', 'milk'} -> {'namkeen'}",0.65,0.56,0.09,9
+"{'rajma', 'tomatoes'} -> {'garlic', 'onions'}",0.98,0.89,0.09,8
+"{'tomatoes', 'onions'} -> {'ghee'}",0.33,0.42,-0.09,27
+"{'tamarind', 'green chillies', 'potatoes'} -> {'coriander leaves'}",1.0,0.9,0.1,9
+"{'rajma', 'onions'} -> {'garlic', 'tomatoes', 'ginger', 'basmati rice'}",0.9,1.0,-0.1,8
+"{'onions', 'tamarind', 'green chillies', 'potatoes'} -> {'coriander leaves'}",1.0,0.9,0.1,9
+"{'tamarind', 'coriander leaves'} -> {'green chillies', 'potatoes'}",0.54,0.64,-0.1,9
+"{'green chillies', 'potatoes'} -> {'onions', 'tamarind', 'coriander leaves'}",0.6,0.5,0.1,9
+"{'green chillies', 'potatoes'} -> {'tamarind', 'coriander leaves'}",0.6,0.5,0.1,9
+"{'ginger'} -> {'garlic', 'tomatoes'}",0.6,0.7,-0.1,23
+"{'tamarind', 'green chillies', 'potatoes'} -> {'onions', 'coriander leaves'}",1.0,0.9,0.1,9
+"{'toor dal'} -> {'wheat flour', 'basmati rice'}",0.48,0.38,0.1,16
+"{'green chillies', 'potatoes'} -> {'onions', 'coriander leaves'}",0.6,0.5,0.1,9
+"{'wheat flour', 'tomatoes', 'onions'} -> {'ghee'}",0.62,0.72,-0.1,18
+"{'wheat flour'} -> {'curd', 'ghee', 'methi leaves'}",0.17,0.07,0.1,4
+"{'ginger', 'basmati rice'} -> {'tomatoes', 'onions'}",1.0,0.9,0.1,9
+"{'rajma', 'onions'} -> {'tomatoes', 'basmati rice'}",0.9,1.0,-0.1,8
+"{'tamarind', 'coriander leaves'} -> {'potatoes'}",0.54,0.64,-0.1,9
+"{'wheat flour'} -> {'ghee', 'methi leaves'}",0.17,0.07,0.1,4
+"{'tomatoes', 'ginger', 'onions'} -> {'rajma'}",0.44,0.35,0.1,8
+"{'onions', 'coriander leaves'} -> {'tamarind', 'green chillies'}",0.49,0.39,0.1,14
+"{'tamarind', 'coriander leaves'} -> {'potatoes', 'onions'}",0.54,0.64,-0.1,9
+"{'garlic', 'tomatoes', 'ginger'} -> {'rajma'}",0.44,0.35,0.1,8
+"{'tamarind', 'coriander leaves'} -> {'onions', 'green chillies', 'potatoes'}",0.54,0.64,-0.1,9
+"{'ginger', 'onions'} -> {'rajma'}",0.43,0.33,0.1,8
+"{'tamarind', 'onions'} -> {'green chillies', 'potatoes'}",0.53,0.62,-0.1,10
+"{'wheat flour'} -> {'curd', 'methi leaves'}",0.17,0.07,0.1,4
+"{'ginger', 'basmati rice'} -> {'tomatoes'}",1.0,0.9,0.1,9
+"{'ginger', 'onions'} -> {'garlic', 'rajma', 'tomatoes'}",0.43,0.33,0.1,8
+"{'ginger'} -> {'tomatoes', 'onions'}",0.6,0.7,-0.1,23
+"{'ginger', 'basmati rice'} -> {'onions'}",1.0,0.9,0.1,9
+"{'tomatoes', 'ginger', 'onions'} -> {'garlic', 'rajma'}",0.44,0.35,0.1,8
+"{'tomatoes'} -> {'potatoes', 'onions'}",0.17,0.27,-0.1,21
+"{'green chillies', 'potatoes'} -> {'coriander leaves'}",0.6,0.5,0.1,9
+"{'rajma', 'onions'} -> {'garlic', 'tomatoes', 'basmati rice'}",0.9,1.0,-0.1,8
+{'tamarind'} -> {'potatoes'},0.28,0.38,-0.1,11
+"{'garlic', 'tomatoes', 'ginger'} -> {'rajma', 'onions'}",0.44,0.35,0.1,8
+"{'garlic', 'ginger'} -> {'tomatoes'}",0.9,1.0,-0.1,23
+{'garam masala'} -> {'coriander leaves'},0.52,0.62,-0.1,15
+{'garam masala'} -> {'tomatoes'},0.52,0.62,-0.1,15
+"{'onions', 'coriander leaves'} -> {'tamarind'}",0.49,0.39,0.1,14
+{'incense sticks'} -> {'kumkum'},0.33,0.23,0.1,6
+"{'ginger', 'onions'} -> {'rajma', 'tomatoes'}",0.43,0.33,0.1,8
+"{'ginger', 'onions'} -> {'garlic', 'rajma'}",0.43,0.33,0.1,8
+"{'rajma', 'onions'} -> {'garlic', 'basmati rice'}",0.9,1.0,-0.1,8
+"{'garam masala'} -> {'tomatoes', 'onions'}",0.52,0.62,-0.1,15
+"{'rajma', 'onions'} -> {'ginger', 'basmati rice'}",0.9,1.0,-0.1,8
+"{'rajma', 'onions'} -> {'tomatoes', 'ginger', 'basmati rice'}",0.9,1.0,-0.1,8
+"{'rajma', 'onions'} -> {'garlic', 'ginger', 'basmati rice'}",0.9,1.0,-0.1,8
+"{'rajma', 'onions'} -> {'basmati rice'}",0.9,1.0,-0.1,8
+{'hair oil'} -> {'soap'},0.46,0.35,0.11,6
+"{'garlic', 'rajma'} -> {'tomatoes'}",1.0,0.89,0.11,8
+"{'curd', 'wheat flour'} -> {'ghee'}",0.96,0.85,0.11,11
+"{'wheat flour'} -> {'curd', 'ghee'}",0.3,0.2,0.11,11
+"{'tomatoes', 'onions'} -> {'potatoes'}",0.22,0.33,-0.11,21
+"{'garlic', 'coriander leaves'} -> {'tomatoes'}",0.89,1.0,-0.11,14
+"{'tamarind'} -> {'potatoes', 'onions'}",0.27,0.38,-0.11,11
+"{'tamarind', 'green chillies'} -> {'coriander leaves'}",0.99,0.88,0.11,14
+{'potatoes'} -> {'tomatoes'},0.41,0.53,-0.11,21
+"{'onions', 'green chillies', 'potatoes'} -> {'coriander leaves'}",0.61,0.5,0.11,9
+{'curd'} -> {'methi leaves'},0.18,0.08,0.11,4
+"{'garlic', 'ginger', 'onions'} -> {'rajma', 'tomatoes'}",0.45,0.35,0.11,8
+{'wheat flour'} -> {'methi leaves'},0.18,0.07,0.11,4
+{'soap'} -> {'hair oil'},0.33,0.22,0.11,6
+"{'garlic', 'tomatoes'} -> {'green chillies'}",0.35,0.46,-0.11,17
+"{'rajma', 'tomatoes'} -> {'garlic'}",1.0,0.89,0.11,8
+"{'onions', 'green chillies', 'potatoes'} -> {'tamarind', 'coriander leaves'}",0.61,0.5,0.11,9
+{'wheat flour'} -> {'tomatoes'},0.37,0.48,-0.11,27
+"{'garlic', 'ginger', 'onions'} -> {'rajma'}",0.45,0.35,0.11,8
+"{'garlic', 'tomatoes', 'ginger', 'onions'} -> {'rajma'}",0.45,0.35,0.11,8
+"{'ginger'} -> {'garlic', 'onions'}",0.59,0.7,-0.11,23
+"{'tamarind', 'green chillies'} -> {'onions', 'coriander leaves'}",0.99,0.88,0.11,14
+"{'ginger'} -> {'garlic', 'tomatoes', 'onions'}",0.59,0.7,-0.11,23
+{'camphor'} -> {'incense sticks'},0.57,0.45,0.12,14
+"{'wheat flour', 'ghee'} -> {'tomatoes'}",0.44,0.56,-0.12,18
+"{'tamarind', 'green chillies', 'onions'} -> {'potatoes'}",0.54,0.67,-0.12,10
+{'ginger'} -> {'onions'},0.61,0.73,-0.12,24
+"{'ghee', 'tomatoes'} -> {'basmati rice', 'onions'}",0.68,0.56,0.12,15
+{'coconut'} -> {'coriander leaves'},0.27,0.38,-0.12,18
+"{'wheat flour', 'ghee'} -> {'onions'}",0.44,0.56,-0.12,18
+"{'potatoes', 'onions'} -> {'tamarind', 'green chillies'}",0.44,0.32,0.12,10
+"{'garam masala'} -> {'tomatoes', 'coriander leaves'}",0.5,0.62,-0.12,15
+"{'garam masala'} -> {'onions', 'tomatoes', 'coriander leaves'}",0.5,0.62,-0.12,15
+"{'garlic', 'ginger'} -> {'onions'}",0.88,1.0,-0.12,23
+"{'wheat flour', 'ghee'} -> {'tomatoes', 'onions'}",0.44,0.56,-0.12,18
+"{'garlic', 'ginger'} -> {'tomatoes', 'onions'}",0.88,1.0,-0.12,23
+"{'potatoes', 'onions'} -> {'tomatoes'}",0.56,0.68,-0.12,21
+"{'basmati rice', 'toor dal'} -> {'wheat flour'}",0.71,0.59,0.12,16
+"{'garam masala'} -> {'onions', 'coriander leaves'}",0.5,0.62,-0.12,15
+"{'wheat flour', 'onions'} -> {'ghee', 'tomatoes'}",0.59,0.72,-0.13,18
+"{'ginger', 'basmati rice'} -> {'rajma', 'tomatoes', 'onions'}",0.93,0.8,0.13,8
+"{'ginger', 'basmati rice'} -> {'rajma', 'onions'}",0.93,0.8,0.13,8
+"{'ginger', 'basmati rice'} -> {'garlic', 'rajma', 'onions'}",0.93,0.8,0.13,8
+"{'ginger', 'basmati rice'} -> {'garlic', 'rajma', 'tomatoes'}",0.93,0.8,0.13,8
+{'camphor'} -> {'coconut'},0.58,0.45,0.13,14
+"{'ginger', 'basmati rice'} -> {'garlic', 'rajma'}",0.93,0.8,0.13,8
+"{'ginger', 'basmati rice'} -> {'rajma'}",0.93,0.8,0.13,8
+"{'ginger', 'basmati rice'} -> {'garlic', 'rajma', 'tomatoes', 'onions'}",0.93,0.8,0.13,8
+"{'ginger', 'basmati rice'} -> {'rajma', 'tomatoes'}",0.93,0.8,0.13,8
+{'camphor'} -> {'kumkum'},0.36,0.23,0.13,7
+{'dish soap'} -> {'floor cleaner'},0.49,0.36,0.13,9
+{'jaggery'} -> {'coconut'},0.35,0.22,0.13,5
+{'mangoes'} -> {'aam panna mix'},0.37,0.24,0.13,7
+"{'wheat flour', 'onions'} -> {'ghee'}",0.59,0.72,-0.13,18
+"{'garlic', 'green chillies'} -> {'tomatoes'}",0.8,0.94,-0.14,17
+"{'incense sticks'} -> {'coconut', 'kumkum'}",0.3,0.15,0.14,4
+"{'ghee', 'tomatoes'} -> {'basmati rice'}",0.69,0.56,0.14,15
+{'coconut'} -> {'kumkum'},0.22,0.09,0.14,4
+"{'potatoes'} -> {'tomatoes', 'onions'}",0.39,0.53,-0.14,21
+"{'besan'} -> {'green chillies', 'onions'}",0.39,0.24,0.15,9
+"{'potatoes', 'onions'} -> {'tamarind', 'green chillies', 'coriander leaves'}",0.44,0.29,0.15,9
+"{'potatoes', 'onions'} -> {'green chillies'}",0.73,0.58,0.15,18
+"{'camphor'} -> {'coconut', 'incense sticks'}",0.5,0.35,0.15,11
+"{'ghee', 'tomatoes', 'onions'} -> {'basmati rice'}",0.71,0.56,0.15,15
+"{'potatoes', 'onions'} -> {'green chillies', 'coriander leaves'}",0.44,0.29,0.15,9
+"{'potatoes', 'onions'} -> {'tamarind', 'coriander leaves'}",0.44,0.29,0.15,9
+"{'tamarind', 'onions'} -> {'potatoes'}",0.53,0.69,-0.16,11
+"{'tamarind', 'potatoes'} -> {'coriander leaves'}",0.97,0.82,0.16,9
+{'sandalwood powder'} -> {'coconut'},0.48,0.32,0.16,8
+"{'green chillies', 'onions'} -> {'besan'}",0.41,0.25,0.16,9
+"{'tamarind', 'potatoes'} -> {'onions', 'green chillies', 'coriander leaves'}",0.97,0.82,0.16,9
+"{'curd', 'ghee'} -> {'wheat flour'}",0.62,0.46,0.16,11
+{'jaggery'} -> {'kumkum'},0.34,0.17,0.16,4
+"{'tamarind', 'potatoes'} -> {'onions', 'coriander leaves'}",0.97,0.82,0.16,9
+"{'potatoes', 'onions'} -> {'coriander leaves'}",0.45,0.29,0.16,9
+"{'tamarind', 'potatoes'} -> {'green chillies', 'coriander leaves'}",0.97,0.82,0.16,9
+"{'methi leaves'} -> {'curd', 'wheat flour'}",0.45,0.29,0.16,4
+"{'methi leaves'} -> {'curd', 'ghee', 'wheat flour'}",0.45,0.29,0.16,4
+{'besan'} -> {'onions'},0.4,0.24,0.16,9
+"{'methi leaves'} -> {'curd', 'ghee'}",0.45,0.29,0.16,4
+"{'methi leaves'} -> {'wheat flour', 'ghee'}",0.46,0.29,0.17,4
+"{'ghee', 'onions'} -> {'basmati rice'}",0.7,0.53,0.17,16
+{'semolina'} -> {'sugar'},0.52,0.69,-0.17,9
+{'methi leaves'} -> {'ghee'},0.47,0.29,0.18,4
+"{'curd', 'ghee'} -> {'methi leaves'}",0.35,0.17,0.18,4
+"{'camphor'} -> {'coconut', 'kumkum'}",0.31,0.13,0.18,4
+"{'tamarind', 'potatoes', 'onions'} -> {'coriander leaves'}",1.0,0.82,0.18,9
+{'methi leaves'} -> {'wheat flour'},0.47,0.29,0.18,4
+"{'tamarind', 'potatoes', 'onions'} -> {'green chillies', 'coriander leaves'}",1.0,0.82,0.18,9
+"{'curd', 'ghee'} -> {'wheat flour', 'methi leaves'}",0.35,0.17,0.18,4
+{'semolina'} -> {'ghee'},0.51,0.69,-0.19,9
+{'semolina'} -> {'cardamom'},0.51,0.69,-0.19,9
+"{'ghee', 'onions'} -> {'tomatoes', 'basmati rice'}",0.69,0.5,0.19,15
+"{'curd', 'ghee', 'wheat flour'} -> {'methi leaves'}",0.56,0.36,0.2,4
+"{'wheat flour', 'ghee'} -> {'curd', 'methi leaves'}",0.32,0.12,0.2,4
+"{'semolina'} -> {'sugar', 'cardamom'}",0.49,0.69,-0.2,9
+{'methi leaves'} -> {'curd'},0.48,0.29,0.2,4
+"{'coconut', 'incense sticks'} -> {'kumkum'}",0.51,0.31,0.2,4
+"{'wheat flour', 'ghee'} -> {'methi leaves'}",0.33,0.12,0.21,4
+"{'curd', 'wheat flour'} -> {'methi leaves'}",0.54,0.31,0.23,4
+"{'curd', 'wheat flour'} -> {'ghee', 'methi leaves'}",0.54,0.31,0.23,4
+"{'green chillies', 'besan'} -> {'onions'}",0.98,0.75,0.23,9
+{'floor cleaner'} -> {'dish soap'},0.46,0.69,-0.23,9
+"{'incense sticks', 'kumkum'} -> {'coconut'}",0.9,0.67,0.23,4
+"{'wheat flour', 'ghee'} -> {'curd'}",0.58,0.34,0.24,11
+{'kumkum'} -> {'coconut'},0.54,0.31,0.24,4
+"{'coconut', 'camphor'} -> {'kumkum'}",0.52,0.29,0.24,4
+"{'coconut', 'kumkum'} -> {'incense sticks'}",0.73,1.0,-0.27,4
+"{'coconut', 'kumkum'} -> {'camphor'}",0.73,1.0,-0.27,4
+"{'camphor', 'kumkum'} -> {'coconut'}",0.86,0.57,0.29,4

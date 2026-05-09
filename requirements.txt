@@ -1,0 +1,8 @@
+pandas
+mlxtend
+fastapi
+uvicorn
+pydantic
+streamlit
+requests
+plotly
